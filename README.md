@@ -1,2 +1,13 @@
 # TechMind-AI
-Next.js + Tailwind C-Drama Streaming App (Netflix-style) built by TechMind AI
+
+TechMind-AI/
+│
+├── techmind-ai-backend/
+│   ├── main.py
+│   ├── requirements.txt
+│   ├── runtime.txt
+│   └── vercel.json
+│
+└── techmind-ai-frontend/
+    └── (optional Streamlit app)
+
