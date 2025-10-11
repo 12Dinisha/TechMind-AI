@@ -1,0 +1,19 @@
+cdrama-app/
+│
+├─ src/
+│   ├─ components/
+│   │   ├─ Navbar.jsx
+│   │   ├─ DramaCard.jsx
+│   │   └─ EpisodeList.jsx
+│   │
+│   ├─ pages/
+│   │   ├─ Home.jsx
+│   │   ├─ DramaDetails.jsx
+│   │   └─ Favorites.jsx
+│   │
+│   ├─ App.jsx
+│   └─ index.jsx
+│
+├─ package.json
+├─ tailwind.config.cjs
+└─ index.css
