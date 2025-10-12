@@ -35,6 +35,11 @@ def root():
         }
     }
 
+@app.get("/dramas")
+def get_dramas(skip: int = 0, limit: int = 20):
+    return DRAMAS[skip : skip + limit]
+
+
 # Get all dramas
 @app.get("/dramas")
 def get_dramas():
