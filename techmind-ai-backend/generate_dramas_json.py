@@ -1,12 +1,14 @@
 import requests
 import json
 import time
+from pathlib import Path
 
 API_KEY = "e96ff0acb4c2ce2a76fc6fa02654023b"
 BASE_URL = "https://api.themoviedb.org/3"
+IMAGE_BASE = "https://image.tmdb.org/t/p/w500"
 
 must_have = [
-    "Love O2O", "Go Ahead", "When I Fly Towards You", "Falling Into Your Smile",
+"Love O2O", "Go Ahead", "When I Fly Towards You", "Falling Into Your Smile",
     "Hidden Love", "Forever and Ever", "Moonlight (月光变奏曲)", "Cute Programmer (程序员那么可爱)",
     "Moonlight Mystique", "You Are My Glory", "Put Your Head on My Shoulder",
     "A Love So Beautiful", "Skate Into Love", "My Huckleberry Friends", "With You",
@@ -34,8 +36,11 @@ must_have = [
     "You Are My Secret", "Lucky's First Love", "Memory Of Encaustic Tile", "Reborn", "Shadow of Love",
     "The Romance of Tiger and Rose", "White Moonlight Introduction Playbook",
     "Love under the Moonlight", "The Love of Hypnotist", "My Girlfriend is an Alien 2",
-    "Please feel at ease Mr. Ling", "Dating in the Kitchen", "Love Ambition"
+    "Please feel at ease Mr. Ling", "Dating in the Kitchen", "Love's Ambition"
 ]
+
+BASE_DIR = Path(__file__).resolve().parent
+OUTPUT_FILE = BASE_DIR / "curated_dramas.json"
 
 def fetch_by_name(name):
     try:
@@ -46,16 +51,17 @@ def fetch_by_name(name):
         }, timeout=10).json()
         results = [r for r in res.get("results", []) if "CN" in r.get("origin_country", [])]
         return results[0] if results else None
-    except:
+    except Exception as e:
+        print(f"Error fetching {name}: {e}")
         return None
 
 def fetch_episodes(tv_id):
+    episodes_list = []
     try:
         res = requests.get(f"{BASE_URL}/tv/{tv_id}", params={"api_key": API_KEY, "language": "en-US"}, timeout=10).json()
-        episodes_list = []
         for season in res.get("seasons", []):
             s_num = season.get("season_number")
-            if s_num == 0:
+            if s_num == 0:  # Skip specials
                 continue
             eps = requests.get(f"{BASE_URL}/tv/{tv_id}/season/{s_num}", params={"api_key": API_KEY, "language": "en-US"}, timeout=10).json().get("episodes", [])
             for ep in eps:
@@ -65,7 +71,14 @@ def fetch_episodes(tv_id):
                     "name": ep.get("name"),
                     "link": f"https://www.themoviedb.org/tv/{tv_id}/season/{s_num}/episode/{ep.get('episode_number')}"
                 })
-        return episodes_list
+    except Exception as e:
+        print(f"Error fetching episodes for TV ID {tv_id}: {e}")
+    return episodes_list
+
+def fetch_genres(tv_id):
+    try:
+        res = requests.get(f"{BASE_URL}/tv/{tv_id}", params={"api_key": API_KEY, "language": "en-US"}, timeout=10).json()
+        return [g["name"] for g in res.get("genres", [])]
     except:
         return []
 
@@ -75,22 +88,26 @@ for i, name in enumerate(must_have, 1):
     print(f"Fetching {i}/{len(must_have)}: {name}")
     drama = fetch_by_name(name)
     if drama:
-        drama["episodes"] = fetch_episodes(drama["id"])
-        curated_dramas.append(drama)
+        drama_data = {
+            "name": drama.get("name"),
+            "year": int(drama.get("first_air_date","0000")[:4]) if drama.get("first_air_date") else None,
+            "genre": fetch_genres(drama["id"]),
+            "image": IMAGE_BASE + drama["poster_path"] if drama.get("poster_path") else None,
+            "episodes": fetch_episodes(drama["id"])
+        }
+        curated_dramas.append(drama_data)
     else:
         curated_dramas.append({
-            "id": None,
             "name": name,
-            "origin_country": ["CN"],
-            "poster_path": None,
-            "vote_average": 0,
-            "first_air_date": "N/A",
-            "overview": "No description available (not found on TMDb)",
+            "year": None,
+            "genre": [],
+            "image": None,
             "episodes": []
         })
-    time.sleep(0.25)
+    time.sleep(0.25)  # Avoid hitting TMDb rate limits
 
-with open("curated_dramas.json", "w", encoding="utf-8") as f:
+# Save JSON
+with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
     json.dump(curated_dramas, f, ensure_ascii=False, indent=4)
 
 print("✅ curated_dramas.json created successfully!")

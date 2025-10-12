@@ -1,24 +1,12 @@
 [
     {
-        "adult": false,
-        "backdrop_path": "/cLURLsL2QSLhnIm6enBjFqIQyqO.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 66776,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "微微一笑很傾城",
-        "overview": "What is it that makes a man fall in love with a woman at first sight? Appearance? Aura? Wealth? NO, when campus prince and gaming expert, student Xiao Nai first saw Bei Wei Wei, what made him fall in love was not her extraordinary beauty, but her slim and slender fingers that were flying across the keyboard and her calm and composed manner!!! Embarrassing, no? At the same time, gaming expert Bei Wei Wei, at this time and place is on the computer, methodically commanding a guild war, and won a perfect and glorious victory despite being at a disadvantage, and was completely unaware that cupid is nearby. Soon after basketball player, swimmer, all-around excellent student, and game company president, Xiao Nai, uses both tactics on and off-line to take this beauty’s heart. Therefore this romance slowly bloomed.",
-        "popularity": 3.8624,
-        "poster_path": "/zqXrBP6CRAX5FkAszdTWWHOb2bY.jpg",
-        "first_air_date": "2016-08-22",
         "name": "Love O2O",
-        "vote_average": 6.718,
-        "vote_count": 87,
+        "year": 2016,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/zqXrBP6CRAX5FkAszdTWWHOb2bY.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -203,26 +191,14 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/rFoYY2Idt9Zz76jKNR4TFuZ6kJ9.jpg",
-        "genre_ids": [
-            18,
-            10751,
-            35
-        ],
-        "id": 107329,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "以家人之名",
-        "overview": "Three friends from troubled families form a unique, lasting bond — but their pasts soon cast a cloud over their lives.",
-        "popularity": 4.9578,
-        "poster_path": "/75SigmLMhs3x4rA149w2hxT3iXD.jpg",
-        "first_air_date": "2020-08-10",
         "name": "Go Ahead",
-        "vote_average": 8.4,
-        "vote_count": 203,
+        "year": 2020,
+        "genre": [
+            "Drama",
+            "Family",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/75SigmLMhs3x4rA149w2hxT3iXD.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -503,25 +479,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/b83r1c4pH6ZWqFpXf6bZiCgqhrK.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 228547,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "当我飞奔向你",
-        "overview": "Set off by a sweet chance encounter, 16-year-old Su Zaizai finds herself helplessly drawn to Zhang Lurang — her smart, charming yet distant schoolmate.",
-        "popularity": 4.609,
-        "poster_path": "/mjCChwZcEZ9902tUAG1hWZlfOHm.jpg",
-        "first_air_date": "2023-06-13",
         "name": "When I Fly Towards You",
-        "vote_average": 8.906,
-        "vote_count": 85,
+        "year": 2023,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/mjCChwZcEZ9902tUAG1hWZlfOHm.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -670,25 +634,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/l3QyCntq6m4E7WTCLsq4DC7NLW1.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 95486,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "你微笑时很美",
-        "overview": "After joining an all-male e-sports team, an amateur gamer tests her skills and leads her team to the world championships.",
-        "popularity": 7.938,
-        "poster_path": "/ka19734c2ENU74uykVqt1tVTjJI.jpg",
-        "first_air_date": "2021-06-23",
         "name": "Falling Into Your Smile",
-        "vote_average": 8.041,
-        "vote_count": 97,
+        "year": 2021,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/ka19734c2ENU74uykVqt1tVTjJI.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -879,24 +831,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/8wDXwRrj7lf0jtd7s1GqH8itrkm.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 210733,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "偷偷藏不住",
-        "overview": "Since high school, Sang Zhi has had a crush on Duan Jiaxu. When fate brings them together again, they find a chance to embark on a sweet relationship.",
-        "popularity": 12.7914,
-        "poster_path": "/riGzESa9N9toumP9OhMmg0QvFPD.jpg",
-        "first_air_date": "2023-06-20",
         "name": "Hidden Love",
-        "vote_average": 8.5,
-        "vote_count": 201,
+        "year": 2023,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/riGzESa9N9toumP9OhMmg0QvFPD.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -1051,24 +991,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/1OMFN8w5JjYokuvZIDWvfJeYyph.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 130107,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "一生一世",
-        "overview": "This story is about Shi Yi, a gentle pleasant and low-key but industry's top voice actress, who ran into the elegant returnee chemistry professor Zhousheng Chen at the airport one day. They gradually develop a mutual understanding in getting along with each other, and join hands to preserve traditional craftsmanship and overcome many storms as they decide to accompany each other for the rest of their lives...",
-        "popularity": 2.2774,
-        "poster_path": "/6csX8pU1p3Hj8DWknw1IJm0c18i.jpg",
-        "first_air_date": "2021-09-06",
         "name": "Forever and Ever",
-        "vote_average": 7.0,
-        "vote_count": 10,
+        "year": 2021,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/6csX8pU1p3Hj8DWknw1IJm0c18i.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -1253,25 +1181,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/1pPwWOD7LPeu82ks6s5xK9okFin.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 125984,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "月光变奏曲",
-        "overview": "After graduating from university, with a passion for publishing, Chu Li successfully entered her dream company, Yuan Yue Publishing House. However, a challenging path lies ahead of her. She was shocked to find out that the publishing industry at this time has undergone huge changes. With her sincerity and professionalism, she earned the respect of renowned authors and became their exclusive editor. Chu Li overcomes the obstacles in her career and finally becomes an established editor. Renowned author Zhou Chuan is said to be gentle as a jade when he’s really not. The two are immediately at odds but Zhou Chuan later discovers that Chu Li is his online friend Monkey. She also discovers that her close online friend, \"L Jun\" is Zhou Chuan.",
-        "popularity": 3.1357,
-        "poster_path": "/6ViVwJz1DsgH3XRJPOUxVivRdO0.jpg",
-        "first_air_date": "2021-05-20",
         "name": "Moonlight",
-        "vote_average": 7.8,
-        "vote_count": 8,
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/6ViVwJz1DsgH3XRJPOUxVivRdO0.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -1492,25 +1408,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/9ZFkaznt6yKi5SvMBib6ChNRK6I.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 133060,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "程序员那么可爱",
-        "overview": "Lu Li admires genius programmer Jiang Yicheng and follows his path, excelling in school. After graduation, she disguises herself as a man to join his company, which doesn’t hire women. Balancing work and her secret, she strikes a deal with Jiang Yicheng to become a \"contract couple\" for a year.",
-        "popularity": 4.447,
-        "poster_path": "/g7Crp1NOdTMgD5Bx6Q2Y9mi4aiE.jpg",
-        "first_air_date": "2021-09-10",
         "name": "Cute Programmer",
-        "vote_average": 7.3,
-        "vote_count": 23,
+        "year": 2021,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/g7Crp1NOdTMgD5Bx6Q2Y9mi4aiE.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -1695,25 +1599,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/a6t5tRwdNh9MlYub0fr2HetALeh.jpg",
-        "genre_ids": [
-            18,
-            10765
-        ],
-        "id": 238680,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "白月梵星",
-        "overview": "Bai Shuo, the youngest daughter of the General's Mansion, aspires to cultivate immortality in order to repay a favor. On her journey to seek immortality, she accidentally rescues the great demon god Fan Yue. As the saying goes, healthy fights strengthen relationships, and they go from mutual manipulation to mutual affection as they fall in love with each other, navigating a love affair intertwined with sweetness and cruelty. Even though they face countless difficulties, their love is strong enough to overcome all limitations, allowing them to truly embrace each other.",
-        "popularity": 5.4758,
-        "poster_path": "/4tqNdo1e3dwxPUGGidcuT9IMfJ1.jpg",
-        "first_air_date": "2025-01-07",
         "name": "Moonlight Mystique",
-        "vote_average": 8.368,
-        "vote_count": 19,
+        "year": 2025,
+        "genre": [
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/4tqNdo1e3dwxPUGGidcuT9IMfJ1.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -1958,25 +1850,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/ttB7H1rF4W3iZ6pMyP6v5u9BMBm.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 127493,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "你是我的荣耀",
-        "overview": "Qiao Jingjing, a celebrity, and Yu Tu, an aerospace engineer were high school classmates. Qiao Jingjing confessed to Yu Tu twice but was rejected both times. Ten years later, Qiao Jingjing became a top celebrity. She wants to become the endorser of a video game but was exposed that her gaming skills are super bad. By chance, she meets Yu Tu, who is now an aerospace engineer and is currently feeling lost about his career. Under Qiao Jingjing's set-up, Yu Tu becomes her gaming coach. They slowly fall in love over time.",
-        "popularity": 3.5928,
-        "poster_path": "/n2j4J1OwOjAsjxSzavRf5AP76kR.jpg",
-        "first_air_date": "2021-07-26",
         "name": "You Are My Glory",
-        "vote_average": 8.358,
-        "vote_count": 60,
+        "year": 2021,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/n2j4J1OwOjAsjxSzavRf5AP76kR.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -2173,25 +2053,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/cXa2nNeXDQXcBdkH82y2AMcpOOK.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 88548,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "致我们暖暖的小时光",
-        "overview": "As Si Tu Mo's graduation is nearing, she is confused about her future plans. Her ordinary days are suddenly shaken up when the genius Physics student Gu Wei Yi appears in her life. The two accidentally end up living together and chaos begins.",
-        "popularity": 3.7207,
-        "poster_path": "/zVYvodC12ZHGVPHX8LJjZHDERmK.jpg",
-        "first_air_date": "2019-04-10",
         "name": "Put Your Head on My Shoulder",
-        "vote_average": 8.0,
-        "vote_count": 60,
+        "year": 2019,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/zVYvodC12ZHGVPHX8LJjZHDERmK.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -2346,24 +2214,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/8HjYmMowFzMAjXeRI6BbjeGIfx5.jpg",
-        "genre_ids": [
-            35
-        ],
-        "id": 75387,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "致我们单纯的小美好",
-        "overview": "The ups and downs of school, family and growing up test the affection between a budding artist and her handsome but indifferent classmate and neighbor.",
-        "popularity": 3.581,
-        "poster_path": "/8bDIVyoxqOkYbBhzhrjY2F9Wep2.jpg",
-        "first_air_date": "2017-11-09",
         "name": "A Love So Beautiful",
-        "vote_average": 7.74,
-        "vote_count": 75,
+        "year": 2017,
+        "genre": [
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/8bDIVyoxqOkYbBhzhrjY2F9Wep2.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -2512,24 +2368,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/nkjdHxvwluy0iSa5tIiEzIYbNog.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 100803,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "冰糖炖雪梨",
-        "overview": "A speed skating girl crosses paths with the ice hockey god of their school. Despite starting off on the wrong foot, they start on a journey to chase after their dreams. During elementary school, the timid and cowardly Li Yu Bing had to endure his seatmate Tang Xue's constant bullying. Even so, they share one thing in common, a dream on the ice. When they meet again at Lin Da University, Li Yu Bing has become the school's ice god while Tang Xue's future remains hazy. Li Yu Bing pulls a few strings to turn Tang Xue into his helper with the goal of getting payback for everything that she did. The more they spend time together, the more Li Yu Bing notices Tang Xue's good qualities. He realizes that his courage on ice is inspired by Tang Xue herself. In turn, he helps Tang Xue rediscover her dream in speed skating.",
-        "popularity": 2.7076,
-        "poster_path": "/ihRyFDl2RdJzB53mwcig2Gh9OFr.jpg",
-        "first_air_date": "2020-03-19",
         "name": "Skate Into Love",
-        "vote_average": 7.9,
-        "vote_count": 19,
+        "year": 2020,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/ihRyFDl2RdJzB53mwcig2Gh9OFr.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -2774,24 +2618,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/o6SrILT37q2q3BaWgjqPsQONDtp.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 78986,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "你好，旧时光",
-        "overview": "Yu Zhou Zhou, a math prodigy, defies her teachers and family's expectations and elects to study liberal arts. Though the transition from math & science to liberal arts major is difficult, she found joy in the new challenges, as well as making new friends and reconnecting with old ones.",
-        "popularity": 2.413,
-        "poster_path": "/3vAAxtW7nOrynljbGisO1U5N2lV.jpg",
-        "first_air_date": "2017-11-08",
         "name": "My Huckleberry Friends",
-        "vote_average": 9.1,
-        "vote_count": 9,
+        "year": 2017,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/3vAAxtW7nOrynljbGisO1U5N2lV.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -2976,24 +2808,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/wm4BhSC7kLYKPb9T3Y5KS4pgBku.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 154105,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "三生有幸遇上你",
-        "overview": "Someone has broken into Hou Jue's house. In the face of inexplicable death threats, Hou Zhirong who worries for his son's safety decides to hire security. While delivering some documents, Wu Shiyi accidentally saves Hou Zhirong and gets handpicked by him to become Hou Jue's personal bodyguard.\n\nHou Jue is immediately resistant to the idea of a female bodyguard intruding into his life. He makes things difficult for Wu Shiyi on purpose, yet she is not the type to easily back down. Over time, their relationship takes a turn for the better. Hou Jue's father becoming more controlling leads Hou Jue to finally leave and stand on his own. Now penniless, Hou Jue sinks into depression at the drastic change in his lifestyle. Yet to find the right person in a vast crowd is a fortune of three lifetimes.",
-        "popularity": 1.5513,
-        "poster_path": "/5R7dlZ6Lr5r5djqhynGF5Nu0PST.jpg",
-        "first_air_date": "2021-12-23",
         "name": "Lucky With You",
-        "vote_average": 7.5,
-        "vote_count": 8,
+        "year": 2021,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/5R7dlZ6Lr5r5djqhynGF5Nu0PST.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -3238,25 +3058,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/g49PjEA0WmpmgBSjqCJEfW4vmHe.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 95100,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "初恋那件小事",
-        "overview": "The story of an ordinary girl who falls head over heels for the most popular guy in school.",
-        "popularity": 2.3639,
-        "poster_path": "/TyiGKJFSNfB0jBJpV7wFKvjwYZ.jpg",
-        "first_air_date": "2019-10-23",
         "name": "A Little Thing Called First Love",
-        "vote_average": 7.7,
-        "vote_count": 20,
+        "year": 2019,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/TyiGKJFSNfB0jBJpV7wFKvjwYZ.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -3477,24 +3285,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/bvMGbHE3jZV6WwS5h6ix9hJAOJR.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 80884,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "香蜜沉沉烬如霜",
-        "overview": "Jin Mi is the daughter of a flower deity who is fed a pill that prevents her from feeling or expressing romantic love. She gets tangled in a love triangle with Heavenly Prince Xu Feng and the ambitious Night Deity Run Yu.",
-        "popularity": 5.4701,
-        "poster_path": "/FdUxxXN0NqS03gxzKgxiWCobue.jpg",
-        "first_air_date": "2018-08-02",
         "name": "Ashes of Love",
-        "vote_average": 8.2,
-        "vote_count": 43,
+        "year": 2018,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/FdUxxXN0NqS03gxzKgxiWCobue.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -3877,25 +3673,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/wLbQlNHDBYTbrsrffeYPG9KlCLy.jpg",
-        "genre_ids": [
-            18,
-            10765
-        ],
-        "id": 69316,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "三生三世十里桃花",
-        "overview": "Three hundred years ago, Bai Qian stood on the Zhu Xian Terrace, turned around and jumped off without regret. Ye Hua stood by the bronze mirror to witness with his own eyes her death. Three hundred years later, in the East Sea Dragon Palace, the two meet unexpectedly. Another lifetime another world, after suffering betrayal Bai Qian no longer feels anything, yet she can't seem to comprehend Ye Hua's actions. Three lives three worlds, her and him, are they fated to love again?",
-        "popularity": 7.5918,
-        "poster_path": "/paeDktO7Bx2lmv9mEDiHtneoYrF.jpg",
-        "first_air_date": "2017-01-30",
         "name": "Eternal Love",
-        "vote_average": 7.655,
-        "vote_count": 55,
+        "year": 2017,
+        "genre": [
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/paeDktO7Bx2lmv9mEDiHtneoYrF.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -4248,26 +4032,14 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/v9OPO2IrLHYcFoRlUhXh9BNks9M.jpg",
-        "genre_ids": [
-            18,
-            9648,
-            10759
-        ],
-        "id": 97706,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "陈情令特別剪辑版",
-        "overview": "\"The Untamed Special Edition\" is a 20-episode cut of The Untamed specially made to overseas fans for better integration and comprehension of the series. This special edition focuses more on Lan Wangji/Lan Zhan and his emotions towards Wei Wuxian/Wei Ying.",
-        "popularity": 2.284,
-        "poster_path": "/eHy38hbjjNyGHXp5DIAyGeiepfF.jpg",
-        "first_air_date": "2019-12-25",
         "name": "The Untamed: Special Edition",
-        "vote_average": 9.5,
-        "vote_count": 15,
+        "year": 2019,
+        "genre": [
+            "Drama",
+            "Mystery",
+            "Action & Adventure"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/eHy38hbjjNyGHXp5DIAyGeiepfF.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -4392,25 +4164,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/1BUHrtSTcDq3Bl3gu3W9b1EacCq.jpg",
-        "genre_ids": [
-            16,
-            10759
-        ],
-        "id": 71194,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "全职高手",
-        "overview": "In the multiplayer online game Glory, Ye Xiu is regarded as a textbook and a top-tier pro-player. However, due to a myriad of reasons, he is kicked from the team. After leaving the pro scene, he finds work in an Internet Cafe as a manager. When Glory launches its tenth server, he throws himself in to the game once more. Possessing ten years of experience, the memories of his past, and an incomplete, self-made weapon, his return along the road to the summit begins!",
-        "popularity": 7.6252,
-        "poster_path": "/rVEAM1xYLnvNRi8xeUnJCnLERIN.jpg",
-        "first_air_date": "2017-04-07",
         "name": "The King's Avatar",
-        "vote_average": 7.784,
-        "vote_count": 51,
+        "year": 2017,
+        "genre": [
+            "Animation",
+            "Action & Adventure"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/rVEAM1xYLnvNRi8xeUnJCnLERIN.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -4661,24 +4421,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/lLnS03oxSLa0MPhypDglWleweZL.jpg",
-        "genre_ids": [
-            10766
-        ],
-        "id": 73028,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我的前半生",
-        "overview": "A group of city dwellers who have to make choices about love and career. Based on Hong Kong novelist Yi Shu's novel of the same name.",
-        "popularity": 3.1277,
-        "poster_path": "/q9OCenjkHEbEzst0l1gzX8IF1wU.jpg",
-        "first_air_date": "2017-07-04",
         "name": "The First Half of My Life",
-        "vote_average": 7.7,
-        "vote_count": 7,
+        "year": 2017,
+        "genre": [
+            "Soap"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/q9OCenjkHEbEzst0l1gzX8IF1wU.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -4935,24 +4683,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/4pBohJyXnAf7yvzyMTD1953RIjY.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 64197,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "琅琊榜",
-        "overview": "Weakened by illness but strong in mind, Mei Changsu enters court politics to seek justice for a tragedy long forgotten.",
-        "popularity": 7.2256,
-        "poster_path": "/taqGVujrSxaRrEXuGlIHGVRi3m4.jpg",
-        "first_air_date": "2015-09-19",
         "name": "Nirvana in Fire",
-        "vote_average": 8.9,
-        "vote_count": 65,
+        "year": 2015,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/taqGVujrSxaRrEXuGlIHGVRi3m4.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -5581,24 +5317,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/zZ8TqZ9KBhQ5TnWmKNpli6c3j9c.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 285136,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "琅琊榜之风起长林",
-        "overview": "",
-        "popularity": 1.1218,
-        "poster_path": "/luWXPGLgHbfL7X75MWqyd9UxcLB.jpg",
-        "first_air_date": "2017-12-18",
         "name": "琅琊榜之风起长林",
-        "vote_average": 9.0,
-        "vote_count": 1,
+        "year": 2017,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/luWXPGLgHbfL7X75MWqyd9UxcLB.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -5903,25 +5627,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/gffJjryXbn3JCJ7Rw4nUyQGzB8l.jpg",
-        "genre_ids": [
-            9648,
-            18
-        ],
-        "id": 65176,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "伪装者",
-        "overview": "Set in the Japanese occupation era, the rich yet naive young master Ming Tai is trained to become an agent, and is later sent to become an underground spy for the Communists. Together with his brother and double agent Ming Lou, they try and bring down Wang Wei's Kuomintang Secret Service Headquarters.",
-        "popularity": 3.0539,
-        "poster_path": "/uCWLUg5Jd3W96mtMgKUvtak6xS7.jpg",
-        "first_air_date": "2015-08-31",
         "name": "The Disguiser",
-        "vote_average": 8.0,
-        "vote_count": 18,
+        "year": 2015,
+        "genre": [
+            "Mystery",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/uCWLUg5Jd3W96mtMgKUvtak6xS7.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -6214,24 +5926,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/zod4ZmqjOioiPfKqLfAFl4e6xof.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 66370,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "欢乐颂",
-        "overview": "Five independent career women living in the Ode to Joy apartment building navigate love, ambition, and personal growth as they chase fulfillment on their own terms. From a successful businesswoman returning from New York to a small-town girl trying to make it in the big city, each faces unique challenges and romantic entanglements while discovering who they truly want to be.",
-        "popularity": 13.0786,
-        "poster_path": "/tvVittrRPohBv5rQXWbghTDOPn9.jpg",
-        "first_air_date": "2016-04-18",
         "name": "Ode to Joy",
-        "vote_average": 6.3,
-        "vote_count": 20,
+        "year": 2016,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/tvVittrRPohBv5rQXWbghTDOPn9.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -7442,24 +7142,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/zod4ZmqjOioiPfKqLfAFl4e6xof.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 66370,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "欢乐颂",
-        "overview": "Five independent career women living in the Ode to Joy apartment building navigate love, ambition, and personal growth as they chase fulfillment on their own terms. From a successful businesswoman returning from New York to a small-town girl trying to make it in the big city, each faces unique challenges and romantic entanglements while discovering who they truly want to be.",
-        "popularity": 13.0786,
-        "poster_path": "/tvVittrRPohBv5rQXWbghTDOPn9.jpg",
-        "first_air_date": "2016-04-18",
         "name": "Ode to Joy",
-        "vote_average": 6.3,
-        "vote_count": 20,
+        "year": 2016,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/tvVittrRPohBv5rQXWbghTDOPn9.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -8670,24 +8358,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/zod4ZmqjOioiPfKqLfAFl4e6xof.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 66370,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "欢乐颂",
-        "overview": "Five independent career women living in the Ode to Joy apartment building navigate love, ambition, and personal growth as they chase fulfillment on their own terms. From a successful businesswoman returning from New York to a small-town girl trying to make it in the big city, each faces unique challenges and romantic entanglements while discovering who they truly want to be.",
-        "popularity": 13.0786,
-        "poster_path": "/tvVittrRPohBv5rQXWbghTDOPn9.jpg",
-        "first_air_date": "2016-04-18",
         "name": "Ode to Joy",
-        "vote_average": 6.3,
-        "vote_count": 20,
+        "year": 2016,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/tvVittrRPohBv5rQXWbghTDOPn9.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -9898,24 +9574,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/7q3658XxvXgJWaLRCt18mzM9OnN.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 105961,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "三十而已",
-        "overview": "Wang Man Ni is a strong-spirited lady who prides herself for having both beauty and brains and believes that she deserves better than what she has. As she falls in love with a man, she marries him immediately, yet later finds out that their differences are taking a huge toll on their relationship. Gu Jia was the homemaker behind her husband’s success from a nerdy programmer to the CEO of a company. She was also the perfect image of a full-time housewife. When another woman threatens her marriage, she doesn’t back down and tries hard to save her relationship with her husband. Zhong Xiao Qin is an ordinary woman with an ordinary job, married to a man with a stable career. She is also a casual writer. One day, the unthinkable happens when the copyrights for her novels are suddenly sold at an exorbitant price, thus turner her into the breadwinner of the family. As a power imbalance is seen between Zhong Xiao Qin and her husband, their marriage is also shaken.",
-        "popularity": 2.5083,
-        "poster_path": "/xGxOsXLScVPxBrnDuSy7MdkPUV8.jpg",
-        "first_air_date": "2020-07-17",
         "name": "Nothing But Thirty",
-        "vote_average": 7.5,
-        "vote_count": 16,
+        "year": 2020,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/xGxOsXLScVPxBrnDuSy7MdkPUV8.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -10178,26 +9842,14 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/22DU3JT5EJ6fCkCUB8iYgwI8stO.jpg",
-        "genre_ids": [
-            80,
-            9648,
-            18
-        ],
-        "id": 104960,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "隐秘的角落",
-        "overview": "A story that follows three children from a coastal town who unintentionally film a murder scene. As the kids become involved with the suspect, it opens up a case that is far more complicated than it looks and entraps several families into an unpredictable outcome.",
-        "popularity": 2.1294,
-        "poster_path": "/i8XHjbwBUbybCQoUJbT89JpcS1c.jpg",
-        "first_air_date": "2020-06-16",
         "name": "The Bad Kids",
-        "vote_average": 8.338,
-        "vote_count": 71,
+        "year": 2020,
+        "genre": [
+            "Crime",
+            "Mystery",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/i8XHjbwBUbybCQoUJbT89JpcS1c.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -10274,24 +9926,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/m4kF4mDN33Fgc1aZSP6qhfY1nnc.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 195580,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "未来的秘密",
-        "overview": "",
-        "popularity": 1.0305,
-        "poster_path": "/lBCPvq9eF711hCRgnsnkY6fTAqR.jpg",
-        "first_air_date": "2019-06-05",
         "name": "Reset Life",
-        "vote_average": 0.0,
-        "vote_count": 0,
+        "year": 2019,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/lBCPvq9eF711hCRgnsnkY6fTAqR.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -10326,26 +9966,14 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/i4xRsWEAwGgL5wMm8jrBbxxXKEI.jpg",
-        "genre_ids": [
-            18,
-            10759,
-            80
-        ],
-        "id": 210757,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "狂飙",
-        "overview": "20 years of perseverance, hot-blooded teenagers finally become the people's hero.",
-        "popularity": 5.9643,
-        "poster_path": "/SIY6lVRZ9W1C4GU3Dvi3l4MSFs.jpg",
-        "first_air_date": "2023-01-14",
         "name": "The Knockout",
-        "vote_average": 8.149,
-        "vote_count": 94,
+        "year": 2023,
+        "genre": [
+            "Drama",
+            "Action & Adventure",
+            "Crime"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/SIY6lVRZ9W1C4GU3Dvi3l4MSFs.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -10584,24 +10212,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/9evU2rFQIR3wic0mnIBw9UNUKbL.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 115479,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "流金岁月",
-        "overview": "Set in 21st century Shanghai, it revolves around two women with different backgrounds and personalities who forge a deep friendship as they support each other through hard times in life.",
-        "popularity": 2.4509,
-        "poster_path": "/6h9vZk8t2PmKnn5qJPZAbtTwGlR.jpg",
-        "first_air_date": "2020-12-28",
         "name": "My Best Friend's Story",
-        "vote_average": 7.0,
-        "vote_count": 5,
+        "year": 2020,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/6h9vZk8t2PmKnn5qJPZAbtTwGlR.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -10834,24 +10450,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/uPRRoRSnF1VdxyBlreWaGkZnYmG.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 156568,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "人世间",
-        "overview": "A story that details the the lives of ordinary civilians amidst the magnanimous changes in Chinese society over the years. At the end of the 1970s, the Zhou family lived in a provincial city in the north. The father, Zhu Zhi Gang, has just participated in the Third Front Movement in Xi Nan. The eldest son, Zhou Bing Yi, responds to a national call to become part of the first batch of \"educated\" youths sent to live and work in rural areas. The eldest daughter, Zhou Rong, follows her poet husband to the countryside of Guizhou. The youngest son, Zhou Bing Kun, is the only one left at home with their mother.\n\nIn the span of 50 years, the Zhou family is swept by the tides of change in China.",
-        "popularity": 3.4895,
-        "poster_path": "/yodcyHtkXKOqQQoIptZZ0bBiS9J.jpg",
-        "first_air_date": "2022-01-28",
         "name": "A Lifelong Journey",
-        "vote_average": 8.8,
-        "vote_count": 12,
+        "year": 2022,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/yodcyHtkXKOqQQoIptZZ0bBiS9J.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -11204,24 +10808,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/h58XZvo62zOmwV35N2LRon9JPcd.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 226186,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "云之羽",
-        "overview": "A story of the rebellious son Gong Ziyu and spy Yun Weishan, who yearns for her freedom. Gong Ziyu lost his father and brother overnight, and was appointed as the head of the family but soon notices this power brought him into a dangerous situation. Yun Weishan is sent to him as a sleeper agent and now she has to choose between freedom and love.",
-        "popularity": 3.2147,
-        "poster_path": "/mkhWfnBNf6oVEmiLzccZTvafWA6.jpg",
-        "first_air_date": "2023-09-02",
         "name": "My Journey To You",
-        "vote_average": 7.6,
-        "vote_count": 17,
+        "year": 2023,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/mkhWfnBNf6oVEmiLzccZTvafWA6.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -11370,25 +10962,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/qh2Sryq5VCjfhqY6dhMdbN0eyY2.jpg",
-        "genre_ids": [
-            9648,
-            35
-        ],
-        "id": 124595,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "御赐小仵作",
-        "overview": "Young girl Chu Chu came from a family of coroners. She meets Prince Xiao Jinyu, a dignified prince in charge of criminal lawsuit who appeared weak and sickly. Prince Xiao lacks reliable manpower to investigate case, while Chu Chu lacks people to stepup, take charge and be a man.  Together, they manage to unravel a shocking case that has dragged on for 18 years. After solving the case, she won the Emperor's approval and is finally certified as the Imperial Coroner, fulfilling her life goal.",
-        "popularity": 4.1283,
-        "poster_path": "/8xlGLbfuGJqzornTo17CQK9PwVX.jpg",
-        "first_air_date": "2021-04-29",
         "name": "The Imperial Coroner",
-        "vote_average": 7.7,
-        "vote_count": 19,
+        "year": 2021,
+        "genre": [
+            "Mystery",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/8xlGLbfuGJqzornTo17CQK9PwVX.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -11825,24 +11405,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/zYawN01rSHBiCZcFmT7bNZiFSig.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 134679,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "安乐传",
-        "overview": "Legend has it that the Han and Di families together established the Great Jing. However, ten years ago, the Di family was convicted of treason, leaving behind only one orphaned girl imprisoned in Daishan. Ten years later, Han Ye, the determined crown prince who aimed to rescue the Di family's lone survivor, unexpectedly crossed paths with a spirited and enchanting female pirate who claimed that she would marry none other than him. She called herself Ren Anle and brought with her a fleet of thirty thousand soldiers, arriving in the capital city to seek the prince's hand in marriage. Throughout the process of relentlessly pursuing Han Ye, Ren Anle demonstrated remarkable wit and intelligence. As their shared values and national aspirations aligned, Han Ye couldn't help but develop affection for Ren Anle.",
-        "popularity": 2.373,
-        "poster_path": "/td2imRpNMZBbl3kXU2laYAFdqDL.jpg",
-        "first_air_date": "2023-07-12",
         "name": "The Legend of Anle",
-        "vote_average": 7.8,
-        "vote_count": 44,
+        "year": 2023,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/td2imRpNMZBbl3kXU2laYAFdqDL.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -12081,24 +11649,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/mQaySAWkSACFAKigEprNyWMZgPE.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 136973,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "与君初相识",
-        "overview": "Ji Yunhe possesses the rare ability to tame demons, but she is confined to the Demon Valley by strict imperial laws. Her life takes an unexpected turn when Chang Yi, a merman, is brought to her by a cruel princess. The princess orders Yunhe to give Chang Yi human speech and legs, forcing him to pledge loyalty. As Yunhe grows sympathetic toward the merman and falls for him, she longs to set him free. But helping him may come at a great cost, putting both their lives in danger.",
-        "popularity": 4.3984,
-        "poster_path": "/9xInp3pwI6o7ANYBe3cWJfkxC2w.jpg",
-        "first_air_date": "2022-03-17",
         "name": "The Blue Whisper",
-        "vote_average": 7.2,
-        "vote_count": 17,
+        "year": 2022,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/9xInp3pwI6o7ANYBe3cWJfkxC2w.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -12355,25 +11911,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/z1MTzx1oP68GJz6A2HHCLbP21b7.jpg",
-        "genre_ids": [
-            18,
-            10759
-        ],
-        "id": 104623,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "少年游之一寸相思",
-        "overview": "In the dark times of the martial arts world amidst turbulent mountains and rivers, Zuo Qing Ci is a young man who comes out of seclusion in search of a lost treasure of the imperial courts. Along the way, he encounters the bandit Fei Kou Er who wears a disguise.\n\nZuo Qing Ci is the son of a marquis who hides his noble roots to travel in Jianghu as a physician. He is searching for the missing scroll of the mountain river painting, a precious treasure that belongs to the imperial courts. He meets a bandit who goes by the name Fek Kou Er. Her background is a mystery and she wears a disguise as she goes on a mission to save her master. When it is revealed that she is actually Sun Yunluo, the young miss of the Zhengyang palace, she becomes a target of attacks. Zuo Qing Ci does not hesitate to save her even if it means being caught in the chaos.",
-        "popularity": 1.4798,
-        "poster_path": "/1yn92A2wodOC8xi7p2dSsucSnGE.jpg",
-        "first_air_date": "2020-06-08",
         "name": "Love in Between",
-        "vote_average": 6.9,
-        "vote_count": 8,
+        "year": 2020,
+        "genre": [
+            "Drama",
+            "Action & Adventure"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/1yn92A2wodOC8xi7p2dSsucSnGE.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -12636,25 +12180,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/tZDzgpuRq1ECdfsKG5G1FDkeZBd.jpg",
-        "genre_ids": [
-            10765,
-            18
-        ],
-        "id": 91035,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "时间都知道",
-        "overview": "Shi Jian time travels back to the past in her dreams after a plane crash. Armed with knowledge from the future, she decides to solve all her problems beforehand and win over her future husband Ye Jiacheng from the beginning. Unfortunately, the younger Ye Jiacheng is an overly ambitious lad who also has a knack for breaking ladies’ hearts.",
-        "popularity": 1.6625,
-        "poster_path": "/ee7YpP33hcyB2WAVqAa0Av0gc8Z.jpg",
-        "first_air_date": "2019-07-16",
         "name": "See You Again",
-        "vote_average": 7.333,
-        "vote_count": 3,
+        "year": 2019,
+        "genre": [
+            "Sci-Fi & Fantasy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/ee7YpP33hcyB2WAVqAa0Av0gc8Z.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -12929,22 +12461,10 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/9VyBVRBw73K1y3ZkMAkssxreG86.jpg",
-        "genre_ids": [],
-        "id": 88927,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我只喜欢你",
-        "overview": "Story about a pair of lovers from high school that span across their union, separation, misunderstanding and eventual reunion.",
-        "popularity": 1.7627,
-        "poster_path": "/jen6kiVpTSiJjqvsIrGc7MPtln7.jpg",
-        "first_air_date": "2019-04-29",
         "name": "Le Coup de Foudre",
-        "vote_average": 7.8,
-        "vote_count": 10,
+        "year": 2019,
+        "genre": [],
+        "image": "https://image.tmdb.org/t/p/w500/jen6kiVpTSiJjqvsIrGc7MPtln7.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -13159,24 +12679,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/yO2IbbpnwcTdEOeNv4uyEHYdJPr.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 82817,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "亲爱的，热爱的",
-        "overview": "Tong Nian is a genius 19-year-old student with high IQ and low EQ, who is also a famous anime cosplay person and sings well. She’s falls in love at first sight with Han Shang Yan, who is a game genius in the e-sports world and never pays attention to the girls.",
-        "popularity": 4.8773,
-        "poster_path": "/xWnuIoWFejrYJXeEyJYUH4ILlVo.jpg",
-        "first_air_date": "2019-07-09",
         "name": "Go Go Squid!",
-        "vote_average": 8.1,
-        "vote_count": 164,
+        "year": 2019,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/xWnuIoWFejrYJXeEyJYUH4ILlVo.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -13427,24 +12935,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/k64Q4UPDc3rcMFoaaMm6Jp5LiNk.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 89542,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我的真朋友",
-        "overview": "A modern drama focusing on the relationship between real estate agents and customers wanting to find the perfect home in a growing property market.",
-        "popularity": 1.9808,
-        "poster_path": "/uhyycu15EmIjhtFGhySAQHkHV7x.jpg",
-        "first_air_date": "2019-05-18",
         "name": "My True Friend",
-        "vote_average": 6.7,
-        "vote_count": 3,
+        "year": 2019,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/uhyycu15EmIjhtFGhySAQHkHV7x.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -13737,24 +13233,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/eXkckWbJ75IevYlzUgMFrtV6uu8.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 93892,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "十年三月三十日",
-        "overview": "A story about six young individuals with different backgrounds and different outlooks who work hard to build a life for themselves in the big city.\n\nJin Ran gives up his high-paying position abroad for the sake of his love and his dreams. He takes up a job as the Chief Operating Officer of a tourism company and gets reunited with his first love Yuan Lai as he jumps at the chance to pursue her again. Career woman Xu Xin Yi crosses paths with professional gamer Ding Ang to start their lives as a couple but things do not turned out as planned due to an unexpected tragedy. Zhao Cheng Zhi, a lawyer making strides in establishing his own practice, butts heads with intern Shen Shuang Shuang and her bright and bubbly personality brings excitement to his otherwise monotonous life.\n\n(Source: ChineseDrama.info)",
-        "popularity": 2.971,
-        "poster_path": "/vsy3LHjBFIS6jC0Z9ek6J3Kz63u.jpg",
-        "first_air_date": "2019-09-19",
         "name": "Ten Years Late",
-        "vote_average": 8.7,
-        "vote_count": 3,
+        "year": 2019,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/vsy3LHjBFIS6jC0Z9ek6J3Kz63u.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -13993,25 +13477,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/NyL6tC8Cii8D3ZYVIvDCOMXwLD.jpg",
-        "genre_ids": [
-            10759,
-            10768
-        ],
-        "id": 122182,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "长歌行",
-        "overview": "Li Chang Ge's family was murdered by Li Shi Min, the Emperor of Tang, during the Xuanwu Gate Incident. She heads to Shuo Province under the guise of a man with hopes of raising an army to kill Li Shi Min to avenge her family's death. However, as a captain of the army of Shuo Province in Zhangzhou, she loses a siege by the Eastern Turkic Khaganate General Ashina Sun, who takes her to serve him as a personal military strategist.",
-        "popularity": 4.4135,
-        "poster_path": "/okG1wxwkfQjZ3txuTnLvNts28m.jpg",
-        "first_air_date": "2021-03-31",
         "name": "The Long Ballad",
-        "vote_average": 8.5,
-        "vote_count": 37,
+        "year": 2021,
+        "genre": [
+            "Action & Adventure",
+            "War & Politics"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/okG1wxwkfQjZ3txuTnLvNts28m.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -14310,24 +13782,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/xrhXQpfYtTqBAgaKmdYlOwJdKzp.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 101723,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "致我们甜甜的小美满",
-        "overview": "Zhou Xiao is a big fan of detective novels. Zhao Fanzhou is a student of forensic science who is talented in the field. The two fall into a sweet romance, yet their story ends in a heartbreak when Zhao Fanzhou breaks up with Zhou Xiao. One day, they meet again.",
-        "popularity": 2.4065,
-        "poster_path": "/6U6GIG0msWI8NKdaTnyINKSl5De.jpg",
-        "first_air_date": "2020-04-10",
         "name": "The Love Equations",
-        "vote_average": 8.1,
-        "vote_count": 9,
+        "year": 2020,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/6U6GIG0msWI8NKdaTnyINKSl5De.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -14500,25 +13960,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/zW7Z7xniks8aQ2BViwF2o2ZOHec.jpg",
-        "genre_ids": [
-            35,
-            10765
-        ],
-        "id": 92779,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "外星女生柴小七",
-        "overview": "The alien girl Chai Xiaoqi tells the story of Fang Xiaoqi, the overbearing president of the alien girl who died from the \"Cape Town Planet\", who was suffering from the \"rainy weather heterosexual amnesia\". A high-energy hilarious and romantic cross-star love story. The female host Chai Xiaoqi is not only an alien, but also a true-handed witch. Once she inhales the hormones emitted by the males in the earth, she will fall into the \"flowery state\" and suffer from various diseases. The fun and ridiculously ridiculous romance will restore the singularity of the girl in the perfection of the girl. In order to survive on the human earth, Chai Xiaoqi will use his various super powers to solve one accident after another, like a roller coaster. The ups and downs will make the audience hooked. The male lord is cold and is an alternative overbearing president.",
-        "popularity": 8.1587,
-        "poster_path": "/sOtUZ34xeQiEZh6n0tC8vkaTNQF.jpg",
-        "first_air_date": "2019-08-19",
         "name": "My Girlfriend is an Alien",
-        "vote_average": 7.8,
-        "vote_count": 49,
+        "year": 2019,
+        "genre": [
+            "Comedy",
+            "Sci-Fi & Fantasy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/sOtUZ34xeQiEZh6n0tC8vkaTNQF.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -14871,24 +14319,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/5BuVAlwQiLHVqTWITHxaLmp2leB.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 87299,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "最动听的事",
-        "overview": "Bei Er Duo, a girl from an ordinary family, dreams about studying in Japan to be a professional voice actor. However, her mother wants her to marry rich whilst she is young, leading to continuous blind dates which irritate Bei Er Duo. In her desperation to raise funds for studying overseas as well as helping her best friend Tang Li out of a crisis, Bei Er Duo joins a couple reality program, encountering top violin maker Ye Shu Wei.",
-        "popularity": 2.443,
-        "poster_path": "/2wVMh3vqvt1IgAhextxwUKxaOAH.jpg",
-        "first_air_date": "2019-01-28",
         "name": "I Hear You",
-        "vote_average": 7.7,
-        "vote_count": 68,
+        "year": 2019,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/2wVMh3vqvt1IgAhextxwUKxaOAH.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -15037,25 +14473,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/2t1EB4tYDOyrAO4rBXOmBHVQBYl.jpg",
-        "genre_ids": [
-            18,
-            10765
-        ],
-        "id": 124268,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "乌鸦小姐与蜥蜴先生",
-        "overview": "Gu Chuan is a passion-filled, vibrant young man with his whole life ahead of him – until his life is turned upside down by a sudden traffic accident. He suffers life-threatening injuries to his heart and surgeons are able to save him by giving him an emergency heart transplant.",
-        "popularity": 2.2071,
-        "poster_path": "/3Ki5BEr3l5Rt7giibU2GI0euGgp.jpg",
-        "first_air_date": "2021-04-26",
         "name": "Miss Crow with Mr. Lizard",
-        "vote_average": 7.0,
-        "vote_count": 11,
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/3Ki5BEr3l5Rt7giibU2GI0euGgp.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -15276,25 +14700,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/4YndtbhAW70hQeJMI9wgdqL18R5.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 127668,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "变成你的那一天",
-        "overview": "The leader of a boyband and an entertainment reporter are forced into many outrageous situations after they switched bodies. Jiang Yi is a big star in the entertainment industry. He is the cold and distant leader of a popular boy band. In reality, he's simply not good at expressing himself ever since his parents divorced when he was young. Meanwhile, Yu Sheng Sheng has become an entertainment reporter who keeps running up against a stone wall at work. Their lives were not meant to intersect, but an accident results in the two exchanging bodies on their birthday which happens to fall on the same day. The sudden change catch them off guard and with only each other to turn to for support in the days and nights that followed, Jiang Yi and Yu Sheng Sheng gradually fall in love.",
-        "popularity": 1.836,
-        "poster_path": "/eojTmcSvMZaVIcRWEQthrGItgHq.jpg",
-        "first_air_date": "2021-06-17",
         "name": "The Day of Becoming You",
-        "vote_average": 6.75,
-        "vote_count": 20,
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/eojTmcSvMZaVIcRWEQthrGItgHq.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -15455,24 +14867,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/n7geLpWf7ZbeiEv4XESL6aOJ78J.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 261600,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "树下有片红房子",
-        "overview": "Chen Huan’er, along with her friends Jing Xichi and Song Cong, navigates the journey from high school to adulthood. Together, they experience love, loss, family struggles, and personal growth. As life takes them in unexpected directions, their enduring friendship remains a constant through every challenge.",
-        "popularity": 2.8402,
-        "poster_path": "/geDp6b1qRXH5ZtetqRU1XLSqDv7.jpg",
-        "first_air_date": "2025-02-15",
         "name": "Always Home",
-        "vote_average": 8.833,
-        "vote_count": 6,
+        "year": 2025,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/geDp6b1qRXH5ZtetqRU1XLSqDv7.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -15657,24 +15057,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/feckhJNtJEakFv4nozOCn0Pykvh.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 196550,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "照亮你",
-        "overview": "A decade after being rescued from a devastating earthquake, Xu Lai returns to China as a reporter and dog trainer. Reuniting with firefighter Jin Shichuan—who doesn’t recognize her—they clash at first but are soon forced to work together to form a search and rescue dog team. As they face life-threatening missions side by side, their past connection resurfaces and a deeper bond begins to grow.",
-        "popularity": 4.1442,
-        "poster_path": "/uYMaig5XjfeeTkmwOzqrFAdnngk.jpg",
-        "first_air_date": "2023-06-02",
         "name": "A Date With the Future",
-        "vote_average": 6.6,
-        "vote_count": 11,
+        "year": 2023,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/uYMaig5XjfeeTkmwOzqrFAdnngk.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -15895,25 +15283,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/reKaaMHb1b6LC3ehppR3nIafKNs.jpg",
-        "genre_ids": [
-            18,
-            10766
-        ],
-        "id": 259857,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "陷入我们的热恋",
-        "overview": "After her college entrance examination, Xu Zhi became the greatest winner in Ruijun Middle School, but she didn't expect that she was about to be defeated in love.",
-        "popularity": 3.1586,
-        "poster_path": "/lHwDCUgN5bjOgWgASt0BMgHQVIQ.jpg",
-        "first_air_date": "2025-05-28",
         "name": "Be Passionately in Love",
-        "vote_average": 9.0,
-        "vote_count": 11,
+        "year": 2025,
+        "genre": [
+            "Drama",
+            "Soap"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/lHwDCUgN5bjOgWgASt0BMgHQVIQ.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -16062,24 +15438,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/tCRULN0yw17rEEUuq4tQqw8qDXI.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 275969,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "一起长大的约定",
-        "overview": "In the lively town of Luxiang, an ordinary girl, Xia Mi, unexpectedly gains entry to the city’s top high school, where she meets three unique classmates: the outgoing Zhang Ruoxi, the steady top student Fan Yuan, and the kind-hearted Lin Ruolei. Together with a diverse group of friends, they embark on a humorous and heartfelt journey, navigating friendship, family, and first love. As they grow and pursue their dreams, they create an unforgettable story of youth and resilience.",
-        "popularity": 1.6214,
-        "poster_path": "/m8mqO065pTz677GcNINFVoahorR.jpg",
-        "first_air_date": "2024-11-22",
         "name": "The Promise of Growing Up Together",
-        "vote_average": 8.0,
-        "vote_count": 2,
+        "year": 2024,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/m8mqO065pTz677GcNINFVoahorR.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -16228,36 +15592,119 @@
         ]
     },
     {
-        "id": null,
         "name": "The Way Home",
-        "origin_country": [
-            "CN"
+        "year": 2024,
+        "genre": [
+            "Drama",
+            "Family"
         ],
-        "poster_path": null,
-        "vote_average": 0,
-        "first_air_date": "N/A",
-        "overview": "No description available (not found on TMDb)",
-        "episodes": []
+        "image": "https://image.tmdb.org/t/p/w500/dTETq4T5N2x6WHyXGbrCROZMdr0.jpg",
+        "episodes": [
+            {
+                "season": 1,
+                "episode": 1,
+                "name": "Episode 1",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/1"
+            },
+            {
+                "season": 1,
+                "episode": 2,
+                "name": "Episode 2",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/2"
+            },
+            {
+                "season": 1,
+                "episode": 3,
+                "name": "Episode 3",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/3"
+            },
+            {
+                "season": 1,
+                "episode": 4,
+                "name": "Episode 4",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/4"
+            },
+            {
+                "season": 1,
+                "episode": 5,
+                "name": "Episode 5",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/5"
+            },
+            {
+                "season": 1,
+                "episode": 6,
+                "name": "Episode 6",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/6"
+            },
+            {
+                "season": 1,
+                "episode": 7,
+                "name": "Episode 7",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/7"
+            },
+            {
+                "season": 1,
+                "episode": 8,
+                "name": "Episode 8",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/8"
+            },
+            {
+                "season": 1,
+                "episode": 9,
+                "name": "Episode 9",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/9"
+            },
+            {
+                "season": 1,
+                "episode": 10,
+                "name": "Episode 10",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/10"
+            },
+            {
+                "season": 1,
+                "episode": 11,
+                "name": "Episode 11",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/11"
+            },
+            {
+                "season": 1,
+                "episode": 12,
+                "name": "Episode 12",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/12"
+            },
+            {
+                "season": 1,
+                "episode": 13,
+                "name": "Episode 13",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/13"
+            },
+            {
+                "season": 1,
+                "episode": 14,
+                "name": "Episode 14",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/14"
+            },
+            {
+                "season": 1,
+                "episode": 15,
+                "name": "Episode 15",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/15"
+            },
+            {
+                "season": 1,
+                "episode": 16,
+                "name": "Episode 16",
+                "link": "https://www.themoviedb.org/tv/278449/season/1/episode/16"
+            }
+        ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/lrmUH2GN9G1BnRrjjWabrjA8bn3.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 110839,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "甜了青梅配竹马",
-        "overview": "After losing her parents in a tragic accident, Zhuo Yifeng suppresses her past through selective amnesia and takes on a new identity as Su Nianfeng. Raised by her parents' friend alongside his son, Su Muyun, she struggles with an uneasy sibling-like relationship. As she navigates high school, Su Nianfeng finds inspiration in her close friend Yue Diyin, whose warmth and resilience motivate her to pursue a career in medicine despite his battle with a mysterious illness.",
-        "popularity": 2.2353,
-        "poster_path": "/g5DcbMk9Tdcqb4XMB5HZdd0kINo.jpg",
-        "first_air_date": "2020-10-08",
         "name": "Sweet First Love",
-        "vote_average": 6.2,
-        "vote_count": 9,
+        "year": 2020,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/g5DcbMk9Tdcqb4XMB5HZdd0kINo.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -16406,24 +15853,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/pp8yqqL9uaDjgTfJWf4eLYDrSo5.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 116328,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我的小确幸",
-        "overview": "A story of urban workplace romance follows a legal intern and a surgeon who reunite as adults. They become colleagues and neighbors. As evenly matched as they are, a relationship starts to blossom.",
-        "popularity": 3.5922,
-        "poster_path": "/rVYSsIcltMoUiADQOissOjX3Xus.jpg",
-        "first_air_date": "2021-01-13",
         "name": "My Little Happiness",
-        "vote_average": 7.714,
-        "vote_count": 21,
+        "year": 2021,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/rVYSsIcltMoUiADQOissOjX3Xus.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -16596,24 +16031,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/kMXhioNDWQ2fvcC2QHVtEVIrVzC.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 95044,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "余生，请多指教",
-        "overview": "Lin Zhixiao's entire world is turned upside down just before graduation. Her father is hospitalized after being diagnosed with cancer which leaves her no choice but to give up an important job opportunity. She and her boyfriend also break up. In an instant, all of her hopes and dreams for the future are gone.\n\nAt this time, Gu Wei, her father's attending physician, walks into Lin Zhixiao's life. Love has the tendency to creep up on you when you're not looking. Two people who have been hurt before gradually get to know each other and fall in love. They go through doubts and hit road bumps, they experience misunderstandings and trying times, but in the process of falling in love, they realize that they are made for each other.",
-        "popularity": 2.198,
-        "poster_path": "/puemYOibrTKQsj9gxfj0FW3DKzz.jpg",
-        "first_air_date": "2022-03-15",
         "name": "The Oath of Love",
-        "vote_average": 6.826,
-        "vote_count": 23,
+        "year": 2022,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/puemYOibrTKQsj9gxfj0FW3DKzz.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -16810,47 +16233,180 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/p7VIIQHXAJr4SReUt6aZ8QjlR5F.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 120561,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "别想打扰我学习",
-        "overview": "Nan Xiangwan, a successful HR manager, struggles with anxiety. Through psychiatric treatment, she revisits her high school years, where she faced personal and academic challenges. Along the way, she forms a meaningful friendship with Lin Xiaoran, a sports student, and begins to learn valuable lessons about success and self-worth.",
-        "popularity": 1.9731,
-        "poster_path": "/2S4sDoYdnBwZi7syn2b9yQzFOOO.jpg",
-        "first_air_date": "2021-03-10",
         "name": "Don't Disturb My Study",
-        "vote_average": 6.2,
-        "vote_count": 4,
-        "episodes": []
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/2S4sDoYdnBwZi7syn2b9yQzFOOO.jpg",
+        "episodes": [
+            {
+                "season": 1,
+                "episode": 1,
+                "name": "Episode 1",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/1"
+            },
+            {
+                "season": 1,
+                "episode": 2,
+                "name": "Episode 2",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/2"
+            },
+            {
+                "season": 1,
+                "episode": 3,
+                "name": "Episode 3",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/3"
+            },
+            {
+                "season": 1,
+                "episode": 4,
+                "name": "Episode 4",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/4"
+            },
+            {
+                "season": 1,
+                "episode": 5,
+                "name": "Episode 5",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/5"
+            },
+            {
+                "season": 1,
+                "episode": 6,
+                "name": "Episode 6",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/6"
+            },
+            {
+                "season": 1,
+                "episode": 7,
+                "name": "Episode 7",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/7"
+            },
+            {
+                "season": 1,
+                "episode": 8,
+                "name": "Episode 8",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/8"
+            },
+            {
+                "season": 1,
+                "episode": 9,
+                "name": "Episode 9",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/9"
+            },
+            {
+                "season": 1,
+                "episode": 10,
+                "name": "Episode 10",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/10"
+            },
+            {
+                "season": 1,
+                "episode": 11,
+                "name": "Episode 11",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/11"
+            },
+            {
+                "season": 1,
+                "episode": 12,
+                "name": "Episode 12",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/12"
+            },
+            {
+                "season": 1,
+                "episode": 13,
+                "name": "Episode 13",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/13"
+            },
+            {
+                "season": 1,
+                "episode": 14,
+                "name": "Episode 14",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/14"
+            },
+            {
+                "season": 1,
+                "episode": 15,
+                "name": "Episode 15",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/15"
+            },
+            {
+                "season": 1,
+                "episode": 16,
+                "name": "Episode 16",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/16"
+            },
+            {
+                "season": 1,
+                "episode": 17,
+                "name": "Episode 17",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/17"
+            },
+            {
+                "season": 1,
+                "episode": 18,
+                "name": "Episode 18",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/18"
+            },
+            {
+                "season": 1,
+                "episode": 19,
+                "name": "Episode 19",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/19"
+            },
+            {
+                "season": 1,
+                "episode": 20,
+                "name": "Episode 20",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/20"
+            },
+            {
+                "season": 1,
+                "episode": 21,
+                "name": "Episode 21",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/21"
+            },
+            {
+                "season": 1,
+                "episode": 22,
+                "name": "Episode 22",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/22"
+            },
+            {
+                "season": 1,
+                "episode": 23,
+                "name": "Episode 23",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/23"
+            },
+            {
+                "season": 1,
+                "episode": 24,
+                "name": "Episode 24",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/24"
+            },
+            {
+                "season": 1,
+                "episode": 25,
+                "name": "Episode 25",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/25"
+            },
+            {
+                "season": 1,
+                "episode": 26,
+                "name": "Episode 26",
+                "link": "https://www.themoviedb.org/tv/120561/season/1/episode/26"
+            }
+        ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/zDUmk3c8WBgwTxs7GonT4mxG1lP.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 211016,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我的卡路里男孩",
-        "overview": "Kang Jiawei and Xu Jingjing, along with their group of high school friends, navigate friendship, growth, and self-discovery, experiencing the highs and lows of their unique youth.",
-        "popularity": 2.4891,
-        "poster_path": "/iUFh9kQSfsj1IGXwRCXGcL7GeyN.jpg",
-        "first_air_date": "2022-09-26",
         "name": "My Calorie Boy",
-        "vote_average": 7.286,
-        "vote_count": 7,
+        "year": 2022,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/iUFh9kQSfsj1IGXwRCXGcL7GeyN.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -17035,25 +16591,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/8GjqDWC98Y1QFF67FX7UHei2a12.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 101724,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "全世界最好的你",
-        "overview": "Lin Xi Chi is a college student majoring in veterinary medicine. She is well-liked and known for being bright and cheerful, although, on the inside, she is more insecure than she would like to let on. Also attending the same university is her childhood friend, avid archer, and national defense student Xu Fang. He has had a crush on Lin XI Chi since they were both at school but has never plucked up enough courage to let her know. Although he can be quick-tempered with others, he always treats Lin Xi Chi with great tenderness.",
-        "popularity": 2.1754,
-        "poster_path": "/3ydL37S8o18Fcf97q61CG5dRfbq.jpg",
-        "first_air_date": "2020-04-10",
         "name": "The Best of You in My Mind",
-        "vote_average": 6.8,
-        "vote_count": 4,
+        "year": 2020,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/3ydL37S8o18Fcf97q61CG5dRfbq.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -17202,24 +16746,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/7XI78TjbqIzxt8gRVQXmnQDCg2D.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 94707,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "明月照我心",
-        "overview": "A princess and a prince who can't see eye to eye find themselves stuck in an arranged marriage. Yet they start opening up to each other because of hypnosis.\n\nLi Ming Yue, a princess, and Li Qian, a prince, are forced to marry each other due to royal obligations. When she triggers memories from his past through the use of hypnosis, Li Qian starts to accept his wife knowing that she can help him regain his memories.",
-        "popularity": 1.815,
-        "poster_path": "/e7TdSKz8lepKCFTxn7D4C6b6s55.jpg",
-        "first_air_date": "2019-10-14",
         "name": "The Love by Hypnotic",
-        "vote_average": 7.7,
-        "vote_count": 6,
+        "year": 2019,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/e7TdSKz8lepKCFTxn7D4C6b6s55.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -17440,25 +16972,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/vNkoE2msdtvcfbsrHozi7Ri7XF9.jpg",
-        "genre_ids": [
-            18,
-            10765
-        ],
-        "id": 129129,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "满月之下请相爱",
-        "overview": "During the \"super moon\" in 2011, Lei Chu Xia escaped from her murderer and travelled into the future to the year 2021. She appears in front of Xu Xiao Dong, and somehow, her existence seems to depend on Xu Xiao Dong’s presence in which they have to stay close to each other. Having no choice but to stay together, Xu Xiao Dong decides to help Lei Chu Xia recover her memory and find out the truth from 10 years ago.",
-        "popularity": 1.8933,
-        "poster_path": "/iaoi1rOtSljTiDL4jrhNCf2dqVp.jpg",
-        "first_air_date": "2021-08-26",
         "name": "Love Under the Full Moon",
-        "vote_average": 6.3,
-        "vote_count": 9,
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/iaoi1rOtSljTiDL4jrhNCf2dqVp.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -17607,24 +17127,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/rFnuaqPvuELiAdedkxiS8oDMNTQ.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 256128,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "爱你",
-        "overview": "Suffering from insomnia and migraines, Shen Xifan consults a traditional Chinese medicine doctor, He Suye. As their lives intersect, an unexpected romance blossoms.",
-        "popularity": 4.7171,
-        "poster_path": "/77ZOUKUU20A63FLHHwA4QNejbTq.jpg",
-        "first_air_date": "2025-02-25",
         "name": "The Best Thing",
-        "vote_average": 8.364,
-        "vote_count": 33,
+        "year": 2025,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/A5gM2VcK35GslbwNcaILRt4Csj8.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -17797,25 +17305,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/q657Pl9ldJiGtw2lfuFpPDMsImH.jpg",
-        "genre_ids": [
-            18,
-            10751
-        ],
-        "id": 231306,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "独家童话",
-        "overview": "Ling Chao and Xiao Tu have been childhood rivals and inseparable friends since kindergarten. Despite his brilliance and perfectionism, Ling Chao always lived in the shadow of Xiao Tu in his mother’s eyes. As they grow up together, their playful rivalry turns into something more.",
-        "popularity": 4.0244,
-        "poster_path": "/1yxAS3aEaZMmytwILyQr4aOLf3D.jpg",
-        "first_air_date": "2023-07-27",
         "name": "Exclusive Fairytale",
-        "vote_average": 7.5,
-        "vote_count": 24,
+        "year": 2023,
+        "genre": [
+            "Drama",
+            "Family"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/1yxAS3aEaZMmytwILyQr4aOLf3D.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -17964,24 +17460,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/8ImVtkjF8BM1lAtftUGb7oXK8kP.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 71061,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "夏至未至",
-        "overview": "When Li Xia and her best friend enroll into the arts specialized Qian Chuan secondary school, they meet the legendary Fu Xiao Si and Lu Zhi Ang. Together, the group of youths officially begin their beautiful high school life. After graduation, the friends part with everyone going their separate ways, but everyone continues to fight for their dreams. However, they're all gradually changing and thus become doubtful about the origin of their friendship. A span of ten years makes them realize that other than memories, nothing can be eternal, but they learnt to love and grow.",
-        "popularity": 3.3539,
-        "poster_path": "/80pZJrv3ZLp4a1XIV3XI8hWjZaS.jpg",
-        "first_air_date": "2017-06-11",
         "name": "Rush to the Dead Summer",
-        "vote_average": 3.2,
-        "vote_count": 6,
+        "year": 2017,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/80pZJrv3ZLp4a1XIV3XI8hWjZaS.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -18274,24 +17758,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/oD7pjI3KmToo7HBUcfTFxznmhY.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 116133,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我的时代，你的时代",
-        "overview": "Ai Qing – also known by her gaming handle Appledog – is one of the top robot combat players in the land. A model professional, smart, and friendly, she has no shortage of fans, among whom is Wu Bai – also known as DT.\n\nUnder Ai Qing’s tutelage, Wu Bai developed a keen passion for robot war contests and gaming, eventually becoming a star performer in his own right.\n\nNow, he has risen to become the robot combat scene’s biggest rising star, captaining a promising new team named Pirate, which threatens to outshine even Ai Qing’s powerful Appledog team.\n\nDespite their professional rivalry, the duo has remained close, and their feelings for one another continue to grow, with romance possibly in the cards.\n\nThe ultimate challenge will come at the annual Robot Combat Competition, where the teams Pirate, Appledog, and others will duke it out for a coveted trophy!",
-        "popularity": 3.0549,
-        "poster_path": "/tSYbZ9ulAZvCU6URzeBCKpwFR5I.jpg",
-        "first_air_date": "2021-02-04",
         "name": "Go Go Squid 2: Dt.Appledog's Time",
-        "vote_average": 6.8,
-        "vote_count": 9,
+        "year": 2021,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/tSYbZ9ulAZvCU6URzeBCKpwFR5I.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -18524,25 +17996,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/exLw0U5ucDPjX5dMniNs0FntzNf.jpg",
-        "genre_ids": [
-            35,
-            9648
-        ],
-        "id": 101007,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "民国奇探",
-        "overview": "In 1920s Shanghai, an infamous police officer, a genius consultant, and a resourceful journalist work together, specializing in strange and unsettling murder mysteries.",
-        "popularity": 3.382,
-        "poster_path": "/boaMHpyQBHqtTvElDzTwloVnk7X.jpg",
-        "first_air_date": "2020-03-24",
         "name": "My Roommate is a Detective",
-        "vote_average": 7.3,
-        "vote_count": 12,
+        "year": 2020,
+        "genre": [
+            "Comedy",
+            "Mystery"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/boaMHpyQBHqtTvElDzTwloVnk7X.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -18763,24 +18223,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/8yfPXapjvJhFnpSEXrGN8cqV1fD.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 261128,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "樱桃琥珀",
-        "overview": "Lin Qile and Jiang Qiaoxi reconnect in high school after a childhood friendship and a lingering misunderstanding. As they navigate youth's ups and downs alongside their classmates, they grow through shared experiences and step into new horizons.",
-        "popularity": 3.9585,
-        "poster_path": "/rusZtGamDuSyXkX8zWERdces6u7.jpg",
-        "first_air_date": "2025-07-14",
         "name": "Our Generation",
-        "vote_average": 8.6,
-        "vote_count": 11,
+        "year": 2025,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/rusZtGamDuSyXkX8zWERdces6u7.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -18929,24 +18377,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/kxfuHytN7j4FV6bpbPvw0CbS1eU.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 110632,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "半是蜜糖半是伤",
-        "overview": "Jiang Jun, a driven woman with a background in economics and psychology, leaves philanthropy to fulfill her late father’s wish by joining a top investment firm. There, she faces intense competition and reunites with her childhood friend-turned-rival, Yuan Shuai. With her intelligence and resilience, she navigates workplace challenges, uncovering hidden schemes while finding success in both her career and love.",
-        "popularity": 3.2265,
-        "poster_path": "/k52mSqO1sXLhuRjNoSMsj1qJ7kD.jpg",
-        "first_air_date": "2020-09-27",
         "name": "Love is Sweet",
-        "vote_average": 7.8,
-        "vote_count": 35,
+        "year": 2020,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/nBsfvD4pLld7nQOvuAKKEA5Gbdh.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -19167,24 +18603,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/tchhr4PIgdILmgUqbfm2fbi9b26.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 233194,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "以爱为营",
-        "overview": "Zheng Shu Yi, a reporter who excels at her job and is determined to land a front-page story, has tried very hard to earn an exclusive interview with top financial executive Shi Yan. Their love story then blossoms due to a mistake. Zheng Shu Yi has written numerous reports through her in-depth research of various industries while Shi Yan is constantly looking for socially responsible start-ups to invest in as he hopes to give back to society as much as he can. Shi Yan finds that Zheng Shu Yi's opinions conveyed through her reports coincide with his own, so he agrees to let her write a series of reports on their company. The two eventually open up new opportunities in their career and also find love.",
-        "popularity": 9.091,
-        "poster_path": "/aSDZcX0FIJJRMNiL7n9J39LyK46.jpg",
-        "first_air_date": "2023-11-03",
         "name": "Only for Love",
-        "vote_average": 8.029,
-        "vote_count": 51,
+        "year": 2023,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/aSDZcX0FIJJRMNiL7n9J39LyK46.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -19405,24 +18829,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/4mn4Bn8Cc3OO1drFdGd8scXthW3.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 225178,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "你给我的喜欢",
-        "overview": "Years after a painful breakup caused by illness and misunderstanding, former lovers Min Hui and Xin Qi reunite in the business world, only for a paternity test to reveal that Min Hui’s son may be Xin Qi’s — forcing them to navigate past wounds, parenthood, and the possibility of rekindled love.",
-        "popularity": 4.4245,
-        "poster_path": "/6kKF4Jrs2BcppSh0BAoXxAYn02V.jpg",
-        "first_air_date": "2023-04-24",
         "name": "The Love You Give Me",
-        "vote_average": 8.5,
-        "vote_count": 31,
+        "year": 2023,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/6kKF4Jrs2BcppSh0BAoXxAYn02V.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -19595,26 +19007,14 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/nnL1jRtytnwuVrDyujk9zcCUOhy.jpg",
-        "genre_ids": [
-            18,
-            35,
-            10751
-        ],
-        "id": 128926,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "贺先生的恋恋不忘",
-        "overview": "He Qiaoyan, the stoic CEO of Heshi Group, and Qin Yiyue, a warm and optimistic child psychologist, find their relationship evolving from professional acquaintance to love when Qin Yiyue begins working with He Qiaoyan's son.",
-        "popularity": 3.7441,
-        "poster_path": "/GUNgKEmiDbQcsdIH2wEBqVyG4V.jpg",
-        "first_air_date": "2021-07-10",
         "name": "Unforgettable Love",
-        "vote_average": 7.875,
-        "vote_count": 60,
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Comedy",
+            "Family"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/dPDndH5bkpHZyQcmNZpoAQIugpi.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -19763,24 +19163,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/dNau464ffjvtYeDXC9cUflg9rLZ.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 259771,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "舍不得星星",
-        "overview": "Tang Yang and Jiang Shi Yan were high school classmates and are close friends for ten years. After finishing school, they both passionately pursued careers in bank credit review and new media communication. Tang Yang helped the families of military martyrs start businesses in her small loan job. Jiang Shi Yan, inspired by their perseverance, made a documentary about their stories, which gained widespread attention. Throughout this journey, the trust and understanding they developed since their teenage years endured various challenges and blossomed into a sincere and beautiful love. They went from being classmates and friends to becoming partners, building a family, and facing life together.",
-        "popularity": 2.627,
-        "poster_path": "/ugf4XlIBcw5x4JMWTuii7uVBG8w.jpg",
-        "first_air_date": "2024-09-23",
         "name": "You Are My Lover Friend",
-        "vote_average": 8.2,
-        "vote_count": 12,
+        "year": 2024,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/ugf4XlIBcw5x4JMWTuii7uVBG8w.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -19965,25 +19353,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/2R06N19r04CWnhTkIE53qTQF8Ms.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 117278,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "原来时光都记得",
-        "overview": "Small town girl Fang Li and the stone-faced straight-A student Luo Yan relive their forgotten days from high school after reuniting in college, thus starting their journey of love that's filled with endless bickering. Fang Li and Luo Yan became classmates during their freshmen year of high school. For Fang Li, Luo Yan's existence was a nightmare. Three years later, they meet again as university students. Luo Yan no longer remembers Fang Li from that time, but the battle between the sunny girl and the proud devil has just begun. The two \"enemies' experience the best times of youth together, recovering the beauty that was once lost and finding the path to their own dreams.",
-        "popularity": 1.7519,
-        "poster_path": "/wxy9oniohV3cWlb1QTCIAMfYUgi.jpg",
-        "first_air_date": "2021-01-20",
         "name": "Always Have, Always Will",
-        "vote_average": 0.0,
-        "vote_count": 0,
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/wxy9oniohV3cWlb1QTCIAMfYUgi.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -20132,25 +19508,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/sQ7vSCiEDf4GFzaItybPWuWQWQq.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 104431,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "你是我的命中注定",
-        "overview": "Two people living on \"parallel lines\" were never meant to interact, but an unanticipated meeting transforms them into each other's destiny.  On a cruise ship bound for Hungary, fledgling art editor Chen Jiaxin meets the highly-educated Wang Xiyi, heir to a huge conglomerate. Flaring passions are quickly followed by 'I do's'. Then shortly after the wedding Chen Jiaxin becomes pregnant. She prioritizes  family over her career before suffering a miscarriage.  Heartbroken, she journeys to Hungary alone. There she endures trials and tribulations. But with perseverance and help from friends, she becomes an accomplished potter. Meanwhile, over seven years of separation Wang Xiyi has matured into someone capable of raising a family.  Since so much time has passed, history and possibility converge when the two meet by chance in Hungary.",
-        "popularity": 2.3509,
-        "poster_path": "/a6wdKoGISGiTLkvaCXr2ujGkFJ3.jpg",
-        "first_air_date": "2020-06-05",
         "name": "You Are My Destiny",
-        "vote_average": 7.06,
-        "vote_count": 25,
+        "year": 2020,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/a6wdKoGISGiTLkvaCXr2ujGkFJ3.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -20371,25 +19735,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/mkyKLpA8Zt4EtgFtZOkb8h1ITu1.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 74940,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "无法拥抱的你",
-        "overview": "A modern-day vampire, indifferent to life, becomes Li Shiya's new neighbor—a germophobe who keeps his distance. Despite this, she feels an irresistible pull to get closer to him. Will she ever be able to break through his walls and embrace him?",
-        "popularity": 1.7123,
-        "poster_path": "/vklJe7PFZvcfsOJRISmq71toTsi.jpg",
-        "first_air_date": "2017-11-20",
         "name": "I Cannot Hug You",
-        "vote_average": 7.3,
-        "vote_count": 7,
+        "year": 2017,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/vklJe7PFZvcfsOJRISmq71toTsi.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -20586,25 +19938,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/gsWHqwEilp9wSare4h4d2nccOqu.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 86862,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "en",
-        "original_name": "我的奇妙男友2之恋恋不忘",
-        "overview": "After mutant Xue Lingqiao leaves actress Tian Jingzhi for her own good, she discovers she’s pregnant. Lingqiao secretly moves in next door to protect her, but a mysterious organization targets her and the unborn child.",
-        "popularity": 2.8386,
-        "poster_path": "/s0ps1tCE9LTu5Vu99ojHyoksZNR.jpg",
-        "first_air_date": "2019-02-14",
         "name": "My Amazing Boyfriend 2: Unforgettable Impression",
-        "vote_average": 8.0,
-        "vote_count": 5,
+        "year": 2019,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/s0ps1tCE9LTu5Vu99ojHyoksZNR.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -20837,25 +20177,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/oQF7J56hfvLKgoSpuTqXhDdGJDX.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 82437,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "狐狸的夏天",
-        "overview": "Gu Chengze, the adopted son of the Gu family, is the CEO of Gu Mall Corporation. Mrs. Gu wishes for her biological grandson, Gu Jinyu to take over the company; and Gu Chengze is tasked to guide the rightful heir towards becoming a respectful businessman. During this time, he meets fashion designer Li Yanshu and discovers that she is Gu Jinyu's ex-girlfriend. He decides to hire her aboard to motivate Gu Jinyu, who still harbors feelings for Li Yanshu. The plan worked on when Gu Jinyu decides to join the company and pursue her. When Mrs. Gu finds out about Gu Jinyu's feelings for Li Yanshu, she was livid and tells Gu Chengze to separate the both of them. This creates an opportunity for Gu Chengze and Li Yanshu to get closer to each other, and they fell in love. With the help of Li Yanshu, Gu Chengze overcomes many difficult situations. Gu Jinyu, after undergoing life-changing experiences, also matures and successfully took over his company.",
-        "popularity": 2.8782,
-        "poster_path": "/2ds2QtyGtYR9OAygAsrbukVO8vg.jpg",
-        "first_air_date": "2017-04-05",
         "name": "The Fox's Summer",
-        "vote_average": 7.4,
-        "vote_count": 5,
+        "year": 2017,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/2ds2QtyGtYR9OAygAsrbukVO8vg.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -21124,24 +20452,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/pg4xOroBDlxIhRK1m5xFyLgXrVD.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 254821,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "五福临门",
-        "overview": "In the bustling capital of Bianjing during the Northern Song Dynasty, Madam Li moves her family in search of better marriage prospects for her five beautiful but quirky daughters, whose love lives have long been her worry. Each daughter, though famous for her beauty and wit, comes with unique quirks: the eldest, Shou Hua, has no interest in remarrying after early widowhood; the third, Kang Ning, is fierce and headstrong; the fourth, Hao De, is well-meaning but blunt; and the youngest, Le Shan, is spoiled and selective.  Challenges abound as they face unexpected setbacks, including a cold reception from the already-married sister they came to visit. As the family reestablishes their business, they navigate a series of humorous and heartwarming misadventures, ultimately finding love and fulfilling their mother’s hopes in this lively tale of family and romance.",
-        "popularity": 7.6029,
-        "poster_path": "/nQrLPR8tjWW7qiL76JTfwmQnB7w.jpg",
-        "first_air_date": "2025-01-25",
         "name": "Perfect Match",
-        "vote_average": 8.2,
-        "vote_count": 53,
+        "year": 2025,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/nQrLPR8tjWW7qiL76JTfwmQnB7w.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -21362,26 +20678,14 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/wN1N9YT9BPdpjpp9BTYW1kyjLWG.jpg",
-        "genre_ids": [
-            18,
-            35,
-            10751
-        ],
-        "id": 81494,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "惹上冷殿下",
-        "overview": "When Situ Feng decides to go back to school, he becomes the center of attention as fans, classmates and the media follow his every move. He meets Chen Qingqing, an ordinary student with a dual personality.",
-        "popularity": 3.3709,
-        "poster_path": "/cPpOYJg3ARYmc3PpB8zDWOhJRWo.jpg",
-        "first_air_date": "2018-08-08",
         "name": "Accidentally in Love",
-        "vote_average": 7.517,
-        "vote_count": 60,
+        "year": 2018,
+        "genre": [
+            "Drama",
+            "Comedy",
+            "Family"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/cPpOYJg3ARYmc3PpB8zDWOhJRWo.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -21566,25 +20870,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/mtmb6XrmJLtSOSK5Sr86yZFKWEJ.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 86605,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "奈何BOSS要娶我",
-        "overview": "In order to receive a bone marrow transplant quicker and be able to continue her career as an actress, Xia Lin enters into a secret marriage with Ling Yi Zhou, the CEO of a company. Despite the conspiracies and misunderstandings they encounter, the two find true love.",
-        "popularity": 3.4633,
-        "poster_path": "/tkxtbsmv4aGR4h3etJM77pJ6WZ.jpg",
-        "first_air_date": "2019-01-17",
         "name": "Well-Intended Love",
-        "vote_average": 7.2,
-        "vote_count": 39,
+        "year": 2019,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/tkxtbsmv4aGR4h3etJM77pJ6WZ.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -21805,24 +21097,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": null,
-        "genre_ids": [
-            35
-        ],
-        "id": 137374,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我才不会被女孩子欺负呢",
-        "overview": "",
-        "popularity": 1.943,
-        "poster_path": "/lbzCxkfltxzVNeBWAlzYO53GhT2.jpg",
-        "first_air_date": "2018-04-12",
         "name": "I Won't Get Bullied By Girls",
-        "vote_average": 0.0,
-        "vote_count": 0,
+        "year": 2018,
+        "genre": [
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/lbzCxkfltxzVNeBWAlzYO53GhT2.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -21971,25 +21251,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/2G5gPvdweGZMJ0X6A6oe8Y7ox1Y.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 114670,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "百岁之好，一言为定",
-        "overview": "A story that follows two people's brave pursuit of love from their campus days to their humble beginnings as they enter the workplace to chase after their dreams together. Xia Linxi's senior year is full of radiance while Jiang Zhenghan's is in peril. Jiang Zhenghan is doing everything he can to earn money and ends up becoming the tutor of a very unwilling Xia Linxi who still hasn't forgotten their terrible first meeting. When the two felt love for the first time, it was sweet and pure. It's the kind of love that you want to profess to the world but it wasn't until after their exams that their feelings became more clear. Just as they wished, Xia Linxi and Jiang Zhenghan are admitted to the same university. From their youth to adulthood, from the school to the workplace, from a school uniform to a wedding dress, they have each other as a lifelong companion.",
-        "popularity": 2.7062,
-        "poster_path": "/5pL9XtTPe9qQZdDXS7gAslbMMKI.jpg",
-        "first_air_date": "2020-12-14",
         "name": "Forever Love",
-        "vote_average": 7.4,
-        "vote_count": 13,
+        "year": 2020,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/5pL9XtTPe9qQZdDXS7gAslbMMKI.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -22162,26 +21430,14 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/aJxMvBSaUdbIkY8nqFkuEarrgcx.jpg",
-        "genre_ids": [
-            16,
-            10765,
-            18
-        ],
-        "id": 206534,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "苍兰诀",
-        "overview": "The ancient demon, Dongfang Qingcang, who has been suppressed for a thousand years, comes back to the three worlds and starts a war between immortals and demons the moment he is reborn. In order to get out, the demon lord swaps souls with the immortal Lan Hua, who has difficulty controlling her magic power, and accidentally kills her immortal body. In desperation, the two embarked on a journey to find a new body. Along the way, the two experienced all sorts of things, fighting and joking, and Lan Hua started to develop feelings for Dongfang Qingcang, but little does she know that all this time, Dongfang Qingcang only used her as a tool to resurrect the ancient god of war Chi Di, and under the calm a larger conspiracy is also quietly carried out ......",
-        "popularity": 5.2878,
-        "poster_path": "/uhCIj0iesocqokUK3YZGphIfG1A.jpg",
-        "first_air_date": "2022-07-15",
         "name": "Love Between Fairy and Devil",
-        "vote_average": 8.4,
-        "vote_count": 5,
+        "year": 2022,
+        "genre": [
+            "Animation",
+            "Sci-Fi & Fantasy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/uhCIj0iesocqokUK3YZGphIfG1A.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -22486,25 +21742,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/ivHQFiIbWJBZPNGV1TX8BGeeLku.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 97442,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "蓬莱间",
-        "overview": "The play tells the story of Bai Qi, whose background is mysterious, and an urban girl named Lin Xia. And also various stories of Sadness and joy, love and hatred in the strange fantasy world.",
-        "popularity": 2.3045,
-        "poster_path": "/sWiSbfYCveSx45GzddVGRiVdGsO.jpg",
-        "first_air_date": "2020-01-06",
         "name": "Fairyland Lovers",
-        "vote_average": 7.5,
-        "vote_count": 2,
+        "year": 2020,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/sWiSbfYCveSx45GzddVGRiVdGsO.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -22719,24 +21963,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/wNSLw756U5JQSpG6POYxHKL2KDH.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 137870,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "星汉灿烂",
-        "overview": "Cheng Shaoshang, left behind by her parents who went off to war, faces challenges from a scheming aunt and struggles with estrangement from her family. Lacking love and security, she is cautious in choosing a marriage partner and meets three suitors: Ling Buyi, the emperor's adopted son; Yuan Shen, a talented figure from Bailu Mountain; and Lou Yao, an aristocrat. Despite a rocky path to love, Shaoshang remains steadfast. Her involvement with Ling Buyi leads them into a mystery surrounding his family and identity and together they confront a national crisis, growing through their experiences and upholding their ideals.",
-        "popularity": 7.0787,
-        "poster_path": "/cTnsH4HNeRE5G1OfPO1JgLRAsao.jpg",
-        "first_air_date": "2022-07-05",
         "name": "Love Like the Galaxy",
-        "vote_average": 7.5,
-        "vote_count": 40,
+        "year": 2022,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/cTnsH4HNeRE5G1OfPO1JgLRAsao.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -23077,24 +22309,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/z1IKUihhY2wziF9yZycUQv01vPH.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 127323,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "且试天下",
-        "overview": "A legendary wuxia romance that focuses on the decade-long romance between Hei Fengxi and Bai Fengxi, and the adventures they embark on together.",
-        "popularity": 5.3628,
-        "poster_path": "/nlqrwsSYPhmv86omOS2sRuBABDr.jpg",
-        "first_air_date": "2022-04-18",
         "name": "Who Rules The World",
-        "vote_average": 7.3,
-        "vote_count": 39,
+        "year": 2022,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/nlqrwsSYPhmv86omOS2sRuBABDr.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -23339,25 +22559,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/wRZZCP33wVM4JhnxClnUH35jueE.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 110966,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "完美先生和差不多小姐",
-        "overview": "This story revolves around the cold and icy \"male god\" professor Zhang Sinian and the calm and sunny Yun Shu. After a fractious first meeting, where Yun Shu dressed down the especially finicky Sinian, she was shocked to find out that he was her university lecturer. Through a series of coincidental encounters, the two agreed to engage in a contractual marriage. As the feelings between them grow, how will they keep their relationship from those around them?",
-        "popularity": 2.9932,
-        "poster_path": "/hcuxSkKXkBgHlSJWPTDy9m9vDzI.jpg",
-        "first_air_date": "2020-09-28",
         "name": "Perfect and Casual",
-        "vote_average": 8.1,
-        "vote_count": 34,
+        "year": 2020,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/hcuxSkKXkBgHlSJWPTDy9m9vDzI.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -23506,25 +22714,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/kVd2xlSYIPbXBVVxvb8f1tjh1aV.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 247453,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "别对我动心",
-        "overview": "On the day Yue Qianling resigned, she coincidentally crossed paths with her secret crush, Gu Xun, who had just joined as the head of the 9th Business Unit. She didn't hesitate to return to the company to boldly pursue Gu Xun, but he remained indifferent. He even harshly rejected her confession in front of the entire school. Little did she know, Gu Xun had long fallen for his fearless online friend \"Sticky Dough Twist\". Who would have expected that his online friend turned out to be Yue Qianling herself? Upon discovering the truth, Gu Xun had no choice but to embark on a humorous and heartwarming \"reverse pursuit\" journey.",
-        "popularity": 4.4448,
-        "poster_path": "/sgWR52ebu4rRCgJjYxCliCITh7H.jpg",
-        "first_air_date": "2024-03-01",
         "name": "Everyone Loves Me",
-        "vote_average": 8.2,
-        "vote_count": 30,
+        "year": 2024,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/sgWR52ebu4rRCgJjYxCliCITh7H.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -23673,25 +22869,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/1vMAnJxMnrbtdXbNY5t786AYsRP.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 210732,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我的反派男友",
-        "overview": "A young girl, Nan Xing, who loves to write, accidentally summons the villain Xiao Wud from the novel she wrote when she makes a wish. The clever and cunning Xiao Wudi, who just came to this world, threatened Nan Xing to allow him to stay in the apartment next to hers. They then start on their love-hate relationship and daily lives that one would never find mundane.",
-        "popularity": 2.3836,
-        "poster_path": "/yyIzL3aZ8SqGIrzAeySYqyxIMSq.jpg",
-        "first_air_date": "2022-09-30",
         "name": "Mr. Bad",
-        "vote_average": 7.9,
-        "vote_count": 17,
+        "year": 2022,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/yyIzL3aZ8SqGIrzAeySYqyxIMSq.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -23840,24 +23024,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/srU1nomOJwLAGk130ws8woCUH1I.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 219915,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "你比星光美丽",
-        "overview": "Ji Xing, a technical talent who works diligently in a technology company, resigned resolutely in order to realize her dream and embarked on the road of entrepreneurship. The team formed by Ji Xing and her younger brother was in jeopardy at the beginning of the business. Just when there was no hope, Ji Xing won the support of Han Ting, President of Dongyang Technology, with his unique insights. With Han Ting's investment, the startup Xingchen is finally on the right track. But Ji Xing \"lost\" her first boyfriend who she had been in love with for seven years. The difficulties of starting a business and the pain of breaking up with her love almost destroyed her. Fortunately, she has the close protection of the sister group.",
-        "popularity": 3.8031,
-        "poster_path": "/1tDJVqFa47IsWtDpdjW1hqnQxEo.jpg",
-        "first_air_date": "2024-07-02",
         "name": "As Beautiful As You",
-        "vote_average": 8.4,
-        "vote_count": 10,
+        "year": 2024,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/1tDJVqFa47IsWtDpdjW1hqnQxEo.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -24102,25 +23274,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/xWb85qKubVjA39rVbBCXLOVl8Kg.jpg",
-        "genre_ids": [
-            18,
-            10765
-        ],
-        "id": 216264,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "神隐",
-        "overview": "Yin, a hardworking Shuining Beast, and Gu Jin, the son of the true God whose magic has been sealed, meet by chance and embark on a quest to find Feng Yin's Immortal Essence. Alongside their companions, Hong Yi of the Fox Clan and Yan Shuang of the Eagle Clan, they face numerous challenges to collect the essence. Battling the villain Qing Lin and his followers, they overcome obstacles and, in the end, not only fulfill their mission to restore peace but also find love, friendship, and family.",
-        "popularity": 3.6658,
-        "poster_path": "/zfhFH0RB0ILxAQqXhA6ffRu15iX.jpg",
-        "first_air_date": "2023-12-11",
         "name": "The Last Immortal",
-        "vote_average": 7.2,
-        "vote_count": 12,
+        "year": 2023,
+        "genre": [
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/33zNWhfS3r0xWp7EaXtO9LDoB5Y.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -24365,25 +23525,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/5fhS6Bh4VnF0SOZyZnhNpc0XHDb.jpg",
-        "genre_ids": [
-            18,
-            10765
-        ],
-        "id": 137206,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "长月烬明",
-        "overview": "In an era when the demons are in power, they are the masters of the despicable cultivators and mortals. The cultivator elders deem it necessary to send someone back in time to determine the origin of the demon lord and to prevent his awakening. Li Susu accepts the mission, becoming the mortal Ye Xiwu, General Ye's third daughter, who is married to Tantai Jin, the hostage prince and future demon lord. She is determined to destroy Tantai Jin, who, in the future, will massacre many. But as a witness to Tantai Jin's past life and rise to power, an unexpected tale emerges, one complicating her quest.",
-        "popularity": 7.6833,
-        "poster_path": "/xcKDmUKEzysLjJEJTjonNoMraht.jpg",
-        "first_air_date": "2023-04-06",
         "name": "Till The End of The Moon",
-        "vote_average": 8.2,
-        "vote_count": 51,
+        "year": 2023,
+        "genre": [
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/xcKDmUKEzysLjJEJTjonNoMraht.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -24628,24 +23776,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/vE8OPTULzuyvgrM0yoFbn2VYisq.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 130822,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "暗格里的秘密",
-        "overview": "Zhou Siyue, a rebellious genius, and Ding Xian, a strong-willed and charming “Cinderella,” start off as unlikely seatmates. But through daily interactions, they slowly come to understand and support each other, forming a bond that stands the test of time.",
-        "popularity": 3.0816,
-        "poster_path": "/gg7Z57buTLxhshathhfza8Lkt57.jpg",
-        "first_air_date": "2021-08-10",
         "name": "Our Secret",
-        "vote_average": 7.5,
-        "vote_count": 30,
+        "year": 2021,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/gg7Z57buTLxhshathhfza8Lkt57.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -24794,24 +23930,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/nP458tk9snY2AJY3MtMb9orBqjK.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 129117,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "周生如故",
-        "overview": "Zhou Sheng Chen was raised by his brother, the Emperor, until the age of thirteen, when he set out to defend the border and establish himself as a loyal and accomplished general. Cui Shi Yi, the well-read daughter of an esteemed family, has been betrothed to the Crown Prince since birth. However, political scheming and tragic events result in Cui Shi Yi falling mute, her former fiance becoming a child Emperor, and Zhou Sheng Chen returning to the capital amidst a cloud of political turmoil.",
-        "popularity": 2.4249,
-        "poster_path": "/iN8GBlkEdngye6igvqC2JQhgrZ7.jpg",
-        "first_air_date": "2021-08-18",
         "name": "One and Only",
-        "vote_average": 8.7,
-        "vote_count": 14,
+        "year": 2021,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/iN8GBlkEdngye6igvqC2JQhgrZ7.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -24960,24 +24084,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/wxz9DOg9wMhkl4E2F3CjwZWSYS9.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 134331,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "点燃我，温暖你",
-        "overview": "As soon as Zhu Yun started college life, the world was completely turned upside down by the intrusion of \"bad boy\" Li Xun. He was regarded by Zhu Yun as a rich, ignorant and incompetent son, but his real identity was actually a special admissions student who was admitted by the school, and a rare programming genius. After several confrontations, the two have some appreciation for each other. The senior Fang Zhijing made things difficult for Zhu Yun many times, Li Xun took action to protect Zhu Yun, and invited her to join the preparation team he set up to win a major programming competition on behalf of the school.",
-        "popularity": 6.0821,
-        "poster_path": "/oFFlFjiMQrOns39k9VbWcrfvbLX.jpg",
-        "first_air_date": "2022-11-03",
         "name": "Lighter and Princess",
-        "vote_average": 7.97,
-        "vote_count": 33,
+        "year": 2022,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/oFFlFjiMQrOns39k9VbWcrfvbLX.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -25198,25 +24310,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/isYIHR7fH8TdS0pBFCaHIAHyk3M.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 100962,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "良辰美景好时光",
-        "overview": "The story revolves around a professional gamer who falls in love with a singer five years older than him.",
-        "popularity": 2.2288,
-        "poster_path": "/9MQkYTrF5mWm1oxUzUNXFxJjziq.jpg",
-        "first_air_date": "2021-04-08",
         "name": "Love Scenery",
-        "vote_average": 7.452,
-        "vote_count": 21,
+        "year": 2021,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/9MQkYTrF5mWm1oxUzUNXFxJjziq.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -25407,22 +24507,10 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/tx9Wi0I6keT4uGtVtqrlmOdA4Ez.jpg",
-        "genre_ids": [],
-        "id": 95103,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "马卡龙少女",
-        "overview": "Jiang Chuchu, a recent graduate, moves to the big city to pursue her dreams and becomes an internet star. As she faces career challenges, she meets Luo Tianyi, a CEO of a popular lingerie company, and a sweet romance develops. Along the way, Chuchu learns about the e-commerce industry and the pressures of online fame, all while navigating her evolving relationship and career.",
-        "popularity": 0.9199,
-        "poster_path": "/a6M4rGKODInSArxheK6LUYY6Hid.jpg",
-        "first_air_date": "2019-05-23",
         "name": "Cheat My Boss",
-        "vote_average": 0.0,
-        "vote_count": 0,
+        "year": 2019,
+        "genre": [],
+        "image": "https://image.tmdb.org/t/p/w500/a6M4rGKODInSArxheK6LUYY6Hid.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -25571,25 +24659,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/ySv1LQCQ66BZaGmobVukxkCSGAi.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 128715,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "世界微尘里",
-        "overview": "Dentist Ai Jingchu, who also teaches at Donghu University, is known to be the most handsome man at school. University librarian Zeng Li, however, is prejudiced against him because of a little misunderstanding. When Zeng Li’s mother forces her to get braces, she tries to avoid Ai Jingchu at all costs, but eventually still ends up becoming his patient. As the two interact more and more with each other, Zeng Li realizes that Ai Jing Chu is actually a very professional and caring person, and starts to develop feelings for him.",
-        "popularity": 2.4022,
-        "poster_path": "/s1nIZLCwadXVXsUjzpJEBQG0TEn.jpg",
-        "first_air_date": "2021-08-16",
         "name": "Sweet Teeth",
-        "vote_average": 8.2,
-        "vote_count": 11,
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/s1nIZLCwadXVXsUjzpJEBQG0TEn.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -25726,24 +24802,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/9T9qr4Jx5Bcz2X0RSujNEWQXsIL.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 221112,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "在暴雪时分",
-        "overview": "As a professional billiards player, Yin Guo has become quite a notable athlete. After receiving an invitation to play in a tournament in Hel, Yin Guo eagerly accepts. Little does she know that meeting former professional billiards player, Lin Yiyang, in Hel will change her life forever.",
-        "popularity": 4.3218,
-        "poster_path": "/1v5ABzgSMlVJG2acb6S6JAkEM2S.jpg",
-        "first_air_date": "2024-02-02",
         "name": "Amidst a Snowstorm of Love",
-        "vote_average": 8.2,
-        "vote_count": 20,
+        "year": 2024,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/1v5ABzgSMlVJG2acb6S6JAkEM2S.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -25928,24 +24992,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/x3dRlyF2RMp25Oz5bEuudd3jcn7.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 226002,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "后浪",
-        "overview": "Professor Ren Xinzheng resigns to start a mentoring class for traditional Chinese medicine, hoping to train true successors. His students—Sun Toutou, his son Ren Tianzhen, lawyer-turned-student Yang Xiaohong, pediatrician Peng Shiyan, and aspiring doctor Zhao Liquan—struggle to get along, but must work through their differences to preserve the legacy of Chinese medicine.",
-        "popularity": 3.729,
-        "poster_path": "/2C8LwBBCnU3uyKppMxIruEr7Zjp.jpg",
-        "first_air_date": "2023-05-14",
         "name": "Gen Z",
-        "vote_average": 6.4,
-        "vote_count": 5,
+        "year": 2023,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/2C8LwBBCnU3uyKppMxIruEr7Zjp.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -26190,25 +25242,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/lUcm7DjzIocjbtskJgOCusVJZUn.jpg",
-        "genre_ids": [
-            10751,
-            18
-        ],
-        "id": 127814,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "爱的二八定律",
-        "overview": "Elite lawyer Qin Shi and resident homebody Yang Hua who got \"married\" for their own purposes unexpectedly find true love in each other. Together, they walk hand in hand towards a happy and fruitful life.",
-        "popularity": 3.3936,
-        "poster_path": "/cgCMrQufjgATGKv1nYVGQnSfHB4.jpg",
-        "first_air_date": "2022-11-14",
         "name": "She and Her Perfect Husband",
-        "vote_average": 7.9,
-        "vote_count": 17,
+        "year": 2022,
+        "genre": [
+            "Family",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/cgCMrQufjgATGKv1nYVGQnSfHB4.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -26453,24 +25493,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/yVjwzHvOKz99fw8QZwa2v0ZiMx3.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 259698,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "私藏浪漫",
-        "overview": "Lobby manager Tu Xiaoning and rising business star Ji Yuheng reconnect as childhood friends with a shared goal of marriage. As their lives intertwine through work and love, they navigate the complexities of relationships, balancing their dual roles as colleagues and newlyweds.",
-        "popularity": 3.4404,
-        "poster_path": "/qdtmy6tKWvVvlLj2kqRJ8Dt6x4W.jpg",
-        "first_air_date": "2024-07-31",
         "name": "You Are My Secret",
-        "vote_average": 8.1,
-        "vote_count": 21,
+        "year": 2024,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/qdtmy6tKWvVvlLj2kqRJ8Dt6x4W.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -26667,25 +25695,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/7IwQJRjADH7rvU3HXwsBuq51sMR.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 94218,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "世界欠我一个初恋",
-        "overview": "A story about first love and romances from the perspective of three couples in the workplace. Because of the prosperous meaning behind her name, Xing Yun is recruited by Xia Ke to work at his gaming company. In her journey from a sketch artist to a gaming designer, she experiences many extremes and jumps many hurdles in dealing with her black-bellied boss. Their continuous bickering brings them closer and the girl who has never been in love before finds that the last hurdle is love.",
-        "popularity": 2.4043,
-        "poster_path": "/wA8ARy0QWJZWLGQyURNjzDL8u2T.jpg",
-        "first_air_date": "2019-09-25",
         "name": "Lucky's First Love",
-        "vote_average": 7.3,
-        "vote_count": 19,
+        "year": 2019,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/wA8ARy0QWJZWLGQyURNjzDL8u2T.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -26834,24 +25850,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/yVdNJ6xOQGUfyN27Zg5kwZO1ez.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 156001,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "昔有琉璃瓦",
-        "overview": "Amid Beijing’s hutongs, three childhood friends bound by love, loss, and legacy grow up to follow diverging paths - one chasing freedom, one preserving history, and one burying unspoken love.",
-        "popularity": 2.1847,
-        "poster_path": "/jMAg7hzKklQlhuOuIdOXlf1c9WC.jpg",
-        "first_air_date": "2022-01-26",
         "name": "Memory of Encaustic Tile",
-        "vote_average": 5.6,
-        "vote_count": 5,
+        "year": 2022,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/jMAg7hzKklQlhuOuIdOXlf1c9WC.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -27060,26 +26064,14 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/QqSXYsmlyFY33oAtgdlcu5OFIp.jpg",
-        "genre_ids": [
-            80,
-            9648,
-            18
-        ],
-        "id": 200737,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "重生之门",
-        "overview": "While investigating an ancient painting that has been stolen, Luo Jian, who heads the criminal investigation team, crosses paths with genius university student Zhuang Wenjie who is from a family of thieves. The unlikely pair work together to crack the case.",
-        "popularity": 2.4473,
-        "poster_path": "/f3dS4Ck958Ds2SMmyqxJV6Uie4C.jpg",
-        "first_air_date": "2022-04-27",
         "name": "Be Reborn",
-        "vote_average": 6.0,
-        "vote_count": 5,
+        "year": 2022,
+        "genre": [
+            "Crime",
+            "Mystery",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/f3dS4Ck958Ds2SMmyqxJV6Uie4C.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -27240,24 +26232,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/j5JnT97TKs9OCXzjt5a0fgOIjvz.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 253093,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "与晋长安",
-        "overview": "General Li Shuang of Taijin finds a man who has lost his memory and names him Jin'an. Jin'an devotes himself to accompanying Li Shuang; however, as he gradually regains his memories, he discovers that he is actually a prince from an enemy nation. Once bound by love, the two are forced into battle. Together, they confront challenges that test their loyalties and beliefs, striving to resolve the conflict and uphold the justice they both believe in.",
-        "popularity": 6.3802,
-        "poster_path": "/ywUfzFmKsWyiXDR6UOfgMaWL9Qd.jpg",
-        "first_air_date": "2025-08-24",
         "name": "Shadow Love",
-        "vote_average": 8.4,
-        "vote_count": 8,
+        "year": 2025,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/ywUfzFmKsWyiXDR6UOfgMaWL9Qd.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -27490,25 +26470,13 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/gxafmR8O7cAJxmrs3RHp1P2ftsY.jpg",
-        "genre_ids": [
-            35,
-            18
-        ],
-        "id": 103635,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "传闻中的陈芊芊",
-        "overview": "Chen Xiaoqian, a struggling screenwriter suddenly finds herself trapped inside her own script as the Third Princess of Dongliang, a female-led kingdom. With her character caught between an arranged engagement to the noble Pei Heng and a forbidden love for Prince Han Shuo of a rival nation, Xiaoqian must rewrite her fate to survive—and discover what love truly means.",
-        "popularity": 2.7203,
-        "poster_path": "/mCsidkxf6ji8e71T07dYff3FjCF.jpg",
-        "first_air_date": "2020-05-18",
         "name": "The Romance of Tiger and Rose",
-        "vote_average": 7.4,
-        "vote_count": 25,
+        "year": 2020,
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/mCsidkxf6ji8e71T07dYff3FjCF.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -27657,24 +26625,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/1AwAhnvh7bK4DYBZmMrksNkUzlF.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 246688,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "白月光攻略手册",
-        "overview": "",
-        "popularity": 1.1026,
-        "poster_path": "/9fGfwNqSbbG0dTMBpfKRARAbGED.jpg",
-        "first_air_date": "2023-10-12",
         "name": "White Moonlight Introduction Playbook",
-        "vote_average": 0.0,
-        "vote_count": 0,
+        "year": 2023,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/9fGfwNqSbbG0dTMBpfKRARAbGED.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -28135,61 +27091,34 @@
         ]
     },
     {
-        "id": null,
         "name": "Love under the Moonlight",
-        "origin_country": [
-            "CN"
-        ],
-        "poster_path": null,
-        "vote_average": 0,
-        "first_air_date": "N/A",
-        "overview": "No description available (not found on TMDb)",
+        "year": null,
+        "genre": [],
+        "image": null,
         "episodes": []
     },
     {
-        "id": null,
         "name": "The Love of Hypnotist",
-        "origin_country": [
-            "CN"
-        ],
-        "poster_path": null,
-        "vote_average": 0,
-        "first_air_date": "N/A",
-        "overview": "No description available (not found on TMDb)",
+        "year": null,
+        "genre": [],
+        "image": null,
         "episodes": []
     },
     {
-        "id": null,
         "name": "My Girlfriend is an Alien 2",
-        "origin_country": [
-            "CN"
-        ],
-        "poster_path": null,
-        "vote_average": 0,
-        "first_air_date": "N/A",
-        "overview": "No description available (not found on TMDb)",
+        "year": null,
+        "genre": [],
+        "image": null,
         "episodes": []
     },
     {
-        "adult": false,
-        "backdrop_path": "/pdCKtMARtuwqj8zpCPLXLrg8Y2t.jpg",
-        "genre_ids": [
-            18,
-            35
-        ],
-        "id": 117549,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "一不小心捡到爱",
-        "overview": "A story of how the 'rabbit' brings home a 'big bad wolf' follows a young woman named Gu An Xin who chances upon the hotshot executive Ling Yue after he encountered an accident. Gu An Xin picked up a man. At first, she thought he was stupid, but after a few days of interaction, he proves himself to be a genius. As it turns out, Ling Yue got into an accident after being caught in the ugly fight for succession of a powerful conglomerate.",
-        "popularity": 3.7743,
-        "poster_path": "/rYquBAJqfHuHdPQ1w2YhISXPb9E.jpg",
-        "first_air_date": "2021-05-20",
         "name": "Please Feel At Ease Mr. Ling",
-        "vote_average": 7.1,
-        "vote_count": 21,
+        "year": 2021,
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/rYquBAJqfHuHdPQ1w2YhISXPb9E.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -28338,24 +27267,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/y5OR3bGoFFrHLG5IbLucej883Ix.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 109866,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "我，喜欢你",
-        "overview": "Working as an assistant chef at the Zijing Hotel, Gu Sheng Nan was a woman well on her way to making her dreams come true. Well situated, in a job that she loved, she was free to express herself through her food, as she sharpened her skills as a chef. In addition to having a great job, she was happily settled in her secret relationship with the hotel’s head chef. Convinced they were destined to build a beautiful life together, Sheng Nan was devastated the day she caught her boyfriend cheating.  As if breaking up with her boyfriend wasn’t bad enough, Sheng Nan soon learns that she may soon be out of a job, thanks to the hotel’s impending acquisition. To make matters worse, an unfortunate misunderstanding lands her on the wrong side of her soon-to-be boss, the sharp-tongued CEO, Lu Jin.",
-        "popularity": 2.6605,
-        "poster_path": "/eq5rIWeVloN5FYtzxuvnzqTdLGP.jpg",
-        "first_air_date": "2020-09-15",
         "name": "Dating in the Kitchen",
-        "vote_average": 6.8,
-        "vote_count": 22,
+        "year": 2020,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/eq5rIWeVloN5FYtzxuvnzqTdLGP.jpg",
         "episodes": [
             {
                 "season": 1,
@@ -28504,24 +27421,12 @@
         ]
     },
     {
-        "adult": false,
-        "backdrop_path": "/vNqDJzm7AR95NpLzDn85dEL84vv.jpg",
-        "genre_ids": [
-            18
-        ],
-        "id": 256920,
-        "origin_country": [
-            "CN"
-        ],
-        "original_language": "zh",
-        "original_name": "许我耀眼",
-        "overview": "Renowned anchor Xu Yan and urban elite Shen Haoming appear to be the perfect couple but struggle to fit into each other’s social circles due to their differing backgrounds. When conflict arises, Xu Yan leaves, prompting Shen Haoming to realize his deep love for her and attempt to win her back. On their journey, they face challenges, shed their facades, and rediscover their true selves.",
-        "popularity": 74.1614,
-        "poster_path": "/iH8J36LMEYdvOlYvbBcYCK0ckpp.jpg",
-        "first_air_date": "2025-09-26",
         "name": "Love's Ambition",
-        "vote_average": 8.0,
-        "vote_count": 3,
+        "year": 2025,
+        "genre": [
+            "Drama"
+        ],
+        "image": "https://image.tmdb.org/t/p/w500/iH8J36LMEYdvOlYvbBcYCK0ckpp.jpg",
         "episodes": [
             {
                 "season": 1,
