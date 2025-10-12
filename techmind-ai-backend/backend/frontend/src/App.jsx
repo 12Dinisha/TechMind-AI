@@ -1,73 +1,70 @@
 import { useEffect, useState } from "react";
-import { fetchDramas } from "./services/api";
+import axios from "axios";
+
+const API_URL = "https://miniature-adventure-jv675jggqpv25544-8000.app.github.dev/dramas";
 
 function App() {
   const [dramas, setDramas] = useState([]);
-  const [expanded, setExpanded] = useState({}); // track which drama is expanded
+  const [search, setSearch] = useState("");
 
   useEffect(() => {
-    fetchDramas().then(setDramas);
+    axios.get(API_URL)
+      .then(res => setDramas(res.data))
+      .catch(err => console.error("Error fetching dramas:", err));
   }, []);
 
-  const toggleExpand = (id) => {
-    setExpanded((prev) => ({ ...prev, [id]: !prev[id] }));
-  };
+  const filtered = dramas.filter(d =>
+    d.name?.toLowerCase().includes(search.toLowerCase())
+  );
 
   return (
-    <div className="bg-gray-900 min-h-screen p-6 text-white">
-      <h1 className="text-4xl font-bold mb-8 text-center">C-Dramas</h1>
+    <div className="min-h-screen bg-gray-900 text-white p-6">
+      <h1 className="text-4xl font-bold text-center mb-8 text-pink-400">🎬 RUFILL - My C-Drama World</h1>
+      <div className="flex justify-center mb-6">
+        <input
+          type="text"
+          placeholder="Search dramas..."
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+          className="p-2 w-80 rounded-lg text-black"
+        />
+      </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-        {dramas.map((d) => (
+      <div className="grid gap-6 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+        {filtered.map((drama) => (
           <div
-            key={d.id}
-            className="bg-gray-800 rounded-lg overflow-hidden shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-2xl"
+            key={drama.id}
+            className="bg-gray-800 rounded-lg shadow-md hover:scale-105 transition-transform duration-300"
           >
-            <div className="relative group">
-              <img
-                src={
-                  d.poster_path
-                    ? `https://image.tmdb.org/t/p/w300${d.poster_path}`
-                    : "https://placehold.co/300x450"
-                }
-                alt={d.name}
-                className="w-full h-72 object-cover"
-              />
-              <div className="absolute inset-0 bg-black bg-opacity-60 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4">
-                <h2 className="text-lg font-semibold">{d.name}</h2>
-                <p className="text-sm mt-1 line-clamp-3">{d.overview}</p>
-                {d.episodes?.length > 0 && (
-                  <button
-                    className="mt-2 text-blue-400 hover:underline self-start"
-                    onClick={() => toggleExpand(d.id)}
-                  >
-                    {expanded[d.id]
-                      ? "Hide Episodes"
-                      : `Show Episodes (${d.episodes.length})`}
-                  </button>
-                )}
-              </div>
+            <img
+              src={
+                drama.poster_path
+                  ? `https://image.tmdb.org/t/p/w500${drama.poster_path}`
+                  : "https://placehold.co/300x450"
+              }
+              alt={drama.name}
+              className="rounded-t-lg w-full h-[350px] object-cover"
+            />
+            <div className="p-3">
+              <h2 className="font-semibold text-lg truncate">{drama.name}</h2>
+              <p className="text-sm text-gray-400 mb-2">{drama.first_air_date}</p>
+              <p className="text-xs text-gray-300 line-clamp-3">{drama.overview}</p>
+              <a
+                href={drama.episodes?.[0]?.link || "#"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 inline-block bg-pink-500 text-white text-sm px-3 py-1 rounded hover:bg-pink-600"
+              >
+                Watch Episodes
+              </a>
             </div>
-
-            {expanded[d.id] && d.episodes?.length > 0 && (
-              <ul className="p-4 max-h-64 overflow-y-auto border-t border-gray-700">
-                {d.episodes.map((ep) => (
-                  <li key={ep.link} className="text-sm mb-2">
-                    <a
-                      href={ep.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-blue-400 hover:underline"
-                    >
-                      S{ep.season}E{ep.episode}: {ep.name}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            )}
           </div>
         ))}
       </div>
+
+      {filtered.length === 0 && (
+        <p className="text-center text-gray-400 mt-10">No dramas found 😢</p>
+      )}
     </div>
   );
 }
